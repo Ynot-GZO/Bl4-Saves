@@ -1,0 +1,2496 @@
+state: 
+  resource_pools: 
+  char_guid: 65BB0CCF406C06951D91C7B964540FC2
+  class: Char_DarkSiren
+  char_name: Amp Witch
+  player_difficulty: Normal
+  experience: 
+  - type: Character
+    level: 50
+    points: 3430227
+  - type: Specialization
+    level: 198
+    points: 217647489
+  inventory: 
+    items: 
+      backpack: 
+        slot_0: 
+          serial: '@Ugr$xKm/)}}!t7t5MiuIOG}*+OWD;7k00'
+          state_flags: 1
+        slot_1: 
+          serial: '@Ugr$!Lm/)}}$pj+I{/}1Pq}oSgLlgi'
+          state_flags: 1
+        slot_2: 
+          serial: '@Ugydj=2}TYgjK>4Ihbq*f4wa}z4Hrs-Dv272nu!X7s)Ndf>W3QQ000'
+          state_flags: 1
+        slot_3: 
+          serial: '@Ugr$xKm/)}}$pj({j0JjBq0UF6O{$?mosXuLC;$'
+          flags: 1
+          state_flags: 1
+        slot_4: 
+          serial: '@Uge8#%m/)}}!o=O6MiuIOG}mOB&=FoT00'
+          state_flags: 1
+        slot_5: 
+          serial: '@Ugy3L+2}TYg%-sc=i7M2gVxmH#!l3e?Mxk<{b/C-'
+          state_flags: 513
+        slot_6: 
+          serial: '@Ugy3L+2__CA45bgsi7M2h8g&zu4/NYU57ntUs6VJas9LCW2m'
+          state_flags: 1
+        slot_7: 
+          serial: '@Uge8Usm/)@{!q/<VNWCv7Xi/fE9}O*mD+d4'
+          state_flags: 1
+        slot_8: 
+          serial: '@UgzR8/2}TYg%)bSyi7M2h5_J<52Gyxe-9i09#X{{utwYU200'
+          state_flags: 1
+        slot_9: 
+          serial: '@Ugd_t@Fme!KDuKeH3iT7!6ZHla3zZV_Fg7~?'
+          state_flags: 1
+        slot_10: 
+          serial: '@Ugy3L+2}TYgjEw>sRG/)46V(qD67>(Y5A~@ss5z)ysB;J'
+          state_flags: 513
+        slot_11: 
+          serial: '@Uge8^+m/)}}!tl?aL{+MNG&sZxieDK3'
+          state_flags: 1
+        slot_12: 
+          serial: '@Ugxp/&2}TYgOsxVsgDTXb4wVK~5>*q`sXnMys8y(2s9y*'
+          state_flags: 513
+        slot_13: 
+          serial: '@Ug#2fK2}TYgjJ*zOgW6OGgIZxwDGlnxLG4fdGpLdWRXdt#q5}W'
+          state_flags: 1
+        slot_14: 
+          serial: '@Ugr%Scm/)}}!c>f)M^&nQaX`D9Q2SPa8UX'
+          state_flags: 1
+        slot_15: 
+          serial: '@Ug!pHG2}TZ*Od!Ig=ukUUrg/CFZiC95%5_k;4C?kl)s6;^@DW-7'
+          state_flags: 1
+        slot_16: 
+          serial: '@Uguq~c2}TYgTtW_&L=`GgLxu*`6SWid6BQN}22}_35/s}D'
+          state_flags: 1
+        slot_17: 
+          serial: '@Ugr$xKm/)}}$pj({><fBSq0UExO{$?mosXuL$N&'
+          state_flags: 1
+        slot_18: 
+          serial: '@Ugr$WBm/)}}$pj*d<OX`wpw>roL#{/Axg-hz'
+          flags: 1
+          state_flags: 1
+        slot_19: 
+          serial: '@Ugd_t@Fme!KCT>t^RG}8ts7J*^y+iFq#X;pk?LpN-?Lq('
+          state_flags: 1
+        slot_20: 
+          serial: '@Ugd_t@Fme!KCT>t^RG}8ts7J*^y+iFq#X;pk?LpN-?Lq('
+          flags: 1
+          state_flags: 1
+        slot_21: 
+          serial: '@UgdhV<Fme!KdQQ+fRG/{JsC1~Bs7!q-Cu$BV6lxS/7HS-7Cjt'
+          state_flags: 1
+        slot_22: 
+          serial: '@UgdhV<Fme!Kq-@YSRG/`;4pkF1sZPy7jY7Rbg+ql!Jd6zk'
+          flags: 1
+          state_flags: 1
+        slot_23: 
+          serial: '@Uge8^+m/)}}!bF&$M>VQ_bwKeO18N^l94P<'
+          state_flags: 1
+        slot_24: 
+          serial: '@Ug!pHG2}TYgT<Q+3Lv8AfLA5og5(c&Apwb@H+SD0^svV7q4e0~`'
+          state_flags: 1
+        slot_25: 
+          serial: '@UgdhV<Fme!KXiU&LRG/))sC1~Bs7Y-q4r&i74{8?b7wRVh'
+          state_flags: 1
+        slot_26: 
+          serial: '@Uge8^+m/)}}$pj+I4$!0`)xJ8Q_/e1=7^r<`00'
+          flags: 1
+          state_flags: 1
+        slot_27: 
+          serial: '@UgdhV<Fme!KvM10wRG}7?4pkF1sW7NIs6MDys9&hC2m'
+          state_flags: 1
+        slot_28: 
+          serial: '@Ugr$`Rm/)}}$pj+I#tw?q`*MN?HL3T}M3cIr00'
+          flags: 1
+          state_flags: 1
+        slot_29: 
+          serial: '@UgdhV<Fme!K=2y@<RG/`;4pkF1sZPZ~?Lp;1#X/i;{X{&B4Fd'
+          flags: 1
+          state_flags: 1
+        slot_30: 
+          serial: '@UgdhV<Fme!K;6%_mRG}7?sC1~Bs7ZY)Cu$BV6e<>K9BL=xVQd%'
+          flags: 1
+          state_flags: 1
+        slot_31: 
+          serial: '@Ugr$`Rm/)}}$pj+IhYX6;`*MN`HL3T}=#sjk00'
+          state_flags: 1
+        slot_32: 
+          serial: '@Ug!pHG2}TZ*Od!HY0-ZyB>Tl/Os+~clFsPFTwcemg98~RSN^(dq00'
+          flags: 1
+          state_flags: 1
+        slot_33: 
+          serial: '@Ugr$`Rm/)}}!r-W&N4;++s8H{txgp;rD*y'
+          state_flags: 1
+    equipped_inventory: 
+      equipped: 
+        slot_6: 
+        - serial: '@Ugr$xKm/)}}$pj({j0JjBq0UF6O{$?mosXuLC;$'
+          flags: 1
+          state_flags: 1
+        slot_5: 
+        - serial: '@Ugr$WBm/)}}$pj*d<OX`wpw>roL#{/Axg-hz'
+          flags: 1
+          state_flags: 1
+        slot_0: 
+        - serial: '@Ugd_t@Fme!KCT>t^RG}8ts7J*^y+iFq#X;pk?LpN-?Lq('
+          flags: 1
+          state_flags: 1
+        slot_1: 
+        - serial: '@UgdhV<Fme!Kq-@YSRG/`;4pkF1sZPy7jY7Rbg+ql!Jd6zk'
+          flags: 1
+          state_flags: 1
+        slot_4: 
+        - serial: '@Uge8^+m/)}}$pj+I4$!0`)xJ8Q_/e1=7^r<`00'
+          flags: 1
+          state_flags: 1
+        slot_7: 
+        - serial: '@Ugr$`Rm/)}}$pj+I#tw?q`*MN?HL3T}M3cIr00'
+          flags: 1
+          state_flags: 1
+        slot_2: 
+        - serial: '@UgdhV<Fme!K=2y@<RG/`;4pkF1sZPZ~?Lp;1#X/i;{X{&B4Fd'
+          flags: 1
+          state_flags: 1
+        slot_3: 
+        - serial: '@UgdhV<Fme!K;6%_mRG}7?sC1~Bs7ZY)Cu$BV6e<>K9BL=xVQd%'
+          flags: 1
+          state_flags: 1
+        slot_8: 
+        - serial: '@Ug!pHG2}TZ*Od!HY0-ZyB>Tl/Os+~clFsPFTwcemg98~RSN^(dq00'
+          flags: 1
+          state_flags: 1
+    equip_slots_unlocked: 
+    - 2
+    - 3
+    - 6
+    - 7
+    - 8
+    active_slot: 1
+  player_customization: 
+  blackmarket_cooldown: 0
+  challenge_objectives: 
+  - challenge_ident: Challenges_Achievements_24_missions_side
+    challenge_bitfield: 
+    - 4194309597
+    - 159506464
+    - 4026564609
+    - 3
+  - challenge_ident: Challenges_Achievements_22_missions_electi
+    challenge_bitfield: 
+    - 1
+  - challenge_ident: Challenges_Achievements_23_missions_claptrap
+    challenge_bitfield: 
+    - 5
+  - challenge_ident: Challenges_Achievements_20_missions_survivalist
+    challenge_bitfield: 
+    - 3
+  gbxactorparts: 
+    character: 'gap,Cosmetics_DarkSiren_Head[Cosmetics_DarkSiren_Head06_PunkMask],Cosmetics_DarkSiren_Skin[Cosmetics_DarkSiren_SkinFilter31_Koto],Cosmetics_Colorization_Primary[Cosmetics_Colorization_Primary_35],Cosmetics_Colorization_Tertiary[Cosmetics_Colorization_Tertiary_1]'
+    vehicle: 'gap,Cosmetics_Vehicle[Cosmetics_Vehicle_Mat32_ImperialGuard]'
+  total_playtime: 172805.625
+  last_played_timestamp: 1758908507
+  first_timestamp: 
+  unique_rewards: 
+  - Reward_Vehicle_Grazer
+  - Reward_HoverDrive_Jakobs_01
+  - pgraph.sdu_upgrades.Weapon_Slot_03
+  - pgraph.sdu_upgrades.Weapon_Slot_04
+  - pgraph.sdu_upgrades.Class_Mod_Slot
+  - pgraph.sdu_upgrades.Enhancement_Slot
+  - pgraph.sdu_upgrades.RepKit_Slot
+  - Reward_Vehicle_DarkSiren
+  - RewardPackage_PreOrder
+  - Reward_HoverDrive_Daedalus_01
+  - Reward_HoverDrive_Daedalus_02
+  - RewardPackage_Combined_CupCake
+  - Reward_HoverDrive_Jakobs_02
+  - RewardPackage_WeaponSkin_28_Ripper
+  - RewardPackage_WeaponSkin_17_DeadWood
+  - Reward_HoverDrive_Jakobs_03
+  - RewardPackage_WeaponSkin_07_CuteCat
+  - RewardPackage_WeaponSkin_06_ElectiSamurai
+  - Reward_HoverDrive_Jakobs_04
+  - RewardPackage_Combined_RainingBullets
+  - Reward_HoverDrive_Order_01
+  - RewardPackage_EchoSkin_34_Daedalus
+  - ChallengeReward_Shiny_Phantom_Flame
+  - ChallengeReward_Shiny_Stray
+  - ChallengeReward_Shiny_Prince
+  - RewardPackage_EchoAttachment_10_Crown
+  - Reward_HoverDrive_Borg_01
+  - ChallengeReward_Shiny_Luty
+  - ChallengeReward_Shiny_RocketReload
+  - Reward_HoverDrive_Jakobs_05
+  - ChallengeReward_Shiny_PotatoThrower
+  - ChallengeReward_Shiny_WomboCombo
+  - RewardPackage_VehicleSkin_19_Meltdown
+  - ChallengeReward_Shiny_QueensRest
+  - ChallengeReward_Shiny_Lucian
+  - ChallengeReward_Shiny_Hellwalker
+  - ChallengeReward_Shiny_Roach
+  - RewardPackage_VehicleSkin_43_NitroFlame
+  - ChallengeReward_Shiny_convergence
+  - ChallengeReward_Shiny_Boomslang
+  - ChallengeReward_Shiny_Slugger
+  - ChallengeReward_Shiny_Kaleidosplode
+  - ChallengeReward_Shiny_RubysGrasp
+  - Reward_HoverDrive_Borg_02
+  - ChallengeReward_Shiny_Bod
+  - ChallengeReward_Shiny_Finnty
+  - ChallengeReward_Shiny_Bugbear
+  - ChallengeReward_Shiny_StopGap
+  - ChallengeReward_Shiny_anarchy
+  - RewardPackage_WeaponSkin_18_CrashTest
+  - Reward_HoverDrive_Daedalus_03
+  - RewardPackage_WeaponSkin_26_Auger
+  - Reward_HoverDrive_Daedalus_04
+  - RewardPackage_WeaponSkin_08_EchoBot
+  packages: 
+  - time_received: 1758836495
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: ChallengeReward_Loyalty_Daedalus
+    source: None
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@Ugfs(8Fme!KHfB(0)Swd8s7l2_r9#a@y+i#&00'
+  - time_received: 1758845776
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: ChallengeReward_Loyalty_Daedalus
+    source: None
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@UgwSAs2}TYg49o%wjp~PL)UcsPjYWOx3@Q&Q7it/U9s&'
+  - time_received: 1758851047
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: Reward_ItemPool_PlanetaryEscape
+    source: Mission_Side_PlanetaryEscape
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@Ugr$%Mm/)}}!o+Q$H>gEDs!@{~I&`Tqs51x'
+  - time_received: 1758851699
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: Reward_ItemPool_Mountains_Vault
+    source: Mission_Side_Vault_Glide
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@UgdhV<Fme!KydKbKRG/*ls3Aj<I*BTY8iTrnI)#db8i(qM00'
+  - time_received: 1758852960
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: ChallengeReward_Loyalty_Daedalus
+    source: None
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@UgwSAs2}TYgjJ*vijp~OwRH7ag7F8Ct7d5F(-9eo~l/to0wL<^'
+  - time_received: 1758859871
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: ChallengeReward_Loyalty_Daedalus
+    source: None
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@UgdhV<Fme!KdM40lRG/*Fs74JJid0S1q&gJ`l?OEo^$YbA0R'
+  - time_received: 1758865644
+    game_stage: 50
+    reward_scale: 1.0
+    rewards_def: ChallengeReward_Loyalty_Daedalus
+    source: None
+    viewed: false
+    contents: 
+    - rewards_data_index: 0
+      serial_numbers: 
+      - '@Uga`vnFme!K{B6)^RG}J`sG&lU3W*wt+EgA?C{!&}PE<Ms'
+  currencies: 
+    cash: 637186714
+    eridium: 79618
+    golden_key: shift
+  ammo: 
+    assaultrifle: 700
+    pistol: 400
+    shotgun: 200
+    smg: 360
+    sniper: 190
+    repairkit: 10
+  checkpoint_name: Vault_Grasslands_P.FT_Vault_GRA_SendOnly_PreBoss
+  world_region_name: Grasslands_Vault
+  personal_vehicle: PV_DarkSiren
+  hover_drive: HoverDrive_Jakobs_05
+  vehicle_weapon_slot: 0
+  lostloot: 
+    cooldown: '-1'
+    items: 
+    - serial: '@Ugxp/&2}TYg%%1`pjVjcl4%MikLXnz@+SDG@DAX=gIs^'
+      in_machine: false
+    - serial: '@Uge8s!m/)}}!tBYQM7=L3=une-A5AW~EDrz'
+      in_machine: true
+    - serial: '@Uge8Oqm/)}}!st(+NWCv7=um@tA59P0D-Qq'
+      in_machine: true
+    - serial: '@Uge(J0Fme!K{(y3#3bm+49ct*%P1HYBKh#K6rQ)Fepi-eup>Cn(Api'
+      in_machine: true
+    - serial: '@Ugv?-o2}TYg%)/m3jVe^57ByTbQZG?6QDIPZP`gm&5C'
+      in_machine: false
+    - serial: '@Ugy3L+2}TYgOe9cfRG}L6sC=kS<w4a#jY9w'
+      in_machine: false
+    - serial: '@Ug!pHG2}TYg4D1eChuYNIRJ+t0gKCp1VNh)iYRy5_j>d!%00'
+      in_machine: true
+    - serial: '@Ug#2fK2}TYg%(e<jgZk7gR11Szi&/+==}<3Gy-~HJi6(vk'
+      in_machine: true
+    - serial: '@UgbV{rFme!K;!IFaRG}7is7CEXr9-VlwL^7k4(b-F90C'
+      in_machine: true
+    - serial: '@Ugfs(8Fme!K_;=7>)SwzQ2bBu-3bhUu67>=R'
+      in_machine: false
+    - serial: '@UgfIh4Fme!K=s(b)3bm+usD7xBsDG$^s4%EEs6MDx2m'
+      in_machine: true
+    - serial: '@Uge92<m/)}}!oWSCL{+MNaX`DHX%W=E2LJ'
+      in_machine: false
+    - serial: '@Ugr$%Mm/)}}!o=#JHmF54DpJFRE)@m='
+      in_machine: false
+    - serial: '@Ugr$`Rm/)}}!stw(MZNDQXi)FF0{{'
+      in_machine: false
+    - serial: '@Uge8s!m/)}}!X>Xzqu$pOG^zK/+!DM1'
+      in_machine: false
+    - serial: '@Uge98>m/)}}!sP9sM!jz*=uq#YsUmd&'
+      in_machine: false
+    - serial: '@Uge8Cmm/)}}!qjh/m8e1ePxUjXc&O8;{RWjkb<dz`N8^&h0{{'
+      in_machine: false
+    - serial: '@Ugr$oHm/)}}!sG=ds!;8t!68!s'
+      in_machine: false
+    - serial: '@UgxFw!2}TYgjD!mcjVjclBDEGZsZQNNg+ld0l/#Kl-9rE'
+      in_machine: false
+    - serial: '@Ugvelk2}TYg%=ZEsjVe^478R+VsGX=y<w1=?)k5t;#Y6Q&00'
+      in_machine: false
+    - serial: '@UgzR8/2}TYgjOGstjVe^5A{7Qz2h/Ey3$+ea4*>'
+      in_machine: false
+    - serial: '@Ugy3L+2}TYgOvDE&jVe^567{HhsC%e<s7=j5)k1/swL<^'
+      in_machine: false
+    - serial: '@UgdhV<Fme!KdMr?ARG/(Psg$Tq)j`EVjYI8300'
+      in_machine: false
+    - serial: '@Ugvelk2}TYgOos*vjVjck5*4Yms7Y-q4{8*u7AhPn9cmr/'
+      in_machine: false
+    - serial: '@Ugr$uJm/)}}!emIGLRG4LG&f`l00'
+      in_machine: false
+    - serial: '@Ugr$uJm/)}}!e~68LshDMb3nV>00'
+      in_machine: false
+    - serial: '@UgcJizFme!KE)`H/RG}7is6<6-Ch8`tQf*M9P_t06P~lKN5d'
+      in_machine: false
+    - serial: '@Uge8^+m/)}}!qje{LRG4Lb3pN{00'
+      in_machine: false
+    - serial: '@Ugydj=2}TYg4EF^JjVe^55;a`tQ7KWI%7e;<I)@t8000'
+      in_machine: false
+    - serial: '@Ugw$Yw2}TYgjHd(/jVe^54mEV>Q72I)QJt!T`h%*48iyJl00'
+      in_machine: false
+    - serial: '@UgbV{rFme##(qw2fs!)kqRHGsl4^<B}22}^u2Q>>d4gm'
+      in_machine: false
+    - serial: '@UgbV{rFme##5@TpIs!)e&)T7R!)}b~v2UQC-4gm'
+      in_machine: false
+    - serial: '@UgxFw!2}TYgjNJwrjVe^44%MikLXTRDnu)qp7}Olp9#kn*E>t<xJ_G'
+      in_machine: false
+    - serial: '@UgfIh4Fme!K>Ne15RG}7is7RGW)kIC/Q)^JKP`eN'
+      in_machine: false
+    - serial: '@Ugw$Yw2}TYgOtuCJjVe^5h7Lt)C2CW3P<>FdP~}j=0ss'
+      in_machine: false
+    - serial: '@Ugydj=2}TYg%<lynjVe^47S*VsLXVn>8j0FeA5<$;EmS(xFb4n'
+      in_machine: false
+    - serial: '@Ug#2fK2}TYg47><RiHg+eR4IcRZBYMHp$@8cG*tu+00'
+      in_machine: false
+    - serial: '@Uge8Xtm/)}}!oUX=s#5Et!6BCb'
+      in_machine: false
+    - serial: '@Ugr%DXm/)}}!rY#qLse>hG&}@~SON'
+      in_machine: false
+    - serial: '@Uge8jxm/)}}!qCg0Mipv(G&)3zSON'
+      in_machine: false
+    - serial: '@Ugr$TAm/)}}!u(#KLOtqyG}(ljToMH'
+      in_machine: false
+    - serial: '@Ugr$cDm/)}}!eFnUM!l~m=uq#Y(IuM!'
+      in_machine: false
+    - serial: '@Uge8Oqm/)}}!sy$eMZNDQXj1RH3jh'
+      in_machine: false
+    - serial: '@Uge8^+m/)}}!ps33s#5KH1B%}S00'
+      in_machine: false
+    - serial: '@Uga`vnFme!KG=ETORG}7is6;*LA8H>eA8J#1P@zzxP`6Ow5C'
+      in_machine: false
+    - serial: '@Ugv4Ng2}TYg47UdgjY@/~RHXW$Hq{2z3KbIp'
+      in_machine: false
+    - serial: '@UgzR8/2}TYg%(n;%jVe^49(AcXs8*<3sCB4&2m'
+      in_machine: false
+    - serial: '@UgfIh4Fme##l2s@)s!)kq)T3&mF7>H5s8*<72m'
+      in_machine: false
+    - serial: '@Ugy>*^2}TYg%=`@sjVe^567{G`<w31N)k391?Lz<'
+      in_machine: false
+    - serial: '@Ugv4Ng2}TYgT=EQsMx{d?DpD^/mD*Gs)GAaj1O'
+      in_machine: false
+    - serial: '@Ugv?-o2}TYg43r5PjVe^57By5TQZZ34QJw08YK5wW`h@@'
+      in_machine: false
+    - serial: '@Ugxp/&2}TYgjP(QxjVe^57BzI}Q6*8G%7fa4`h@@'
+      in_machine: false
+    - serial: '@UgxFw!2}TYgOwI)wjVe^54mE5jQaw>=QDIPTP;*dsP@zz<Q0Y+f5C'
+      in_machine: false
+    - serial: '@Ugr$lGm/)}}!sK0`MHT9NG})w@)R8y<'
+      in_machine: false
+    - serial: '@Uge8Rrm/)}}!r=U%Lp/zzG}nZh+z~GT'
+      in_machine: false
+    - serial: '@Ugr$-Om/)}}!hAWPMkT6!Ye4bqQ2WjR00'
+      in_machine: false
+    - serial: '@Uge92<m/)}}!a!P}LRG4LYe2h;00'
+      in_machine: false
+    - serial: '@Ugr$fEm/)}}!t6VsQK(LpL4`q$K@A&9gKC311O'
+      in_machine: false
+    - serial: '@Uge8jxm/)}}!g&6mMipv(aX^P!-%bD'
+      in_machine: false
+    - serial: '@Uge8>*m/)}}!f<$?L{(~iG&-b*WRXq)'
+      in_machine: false
+    - serial: '@Ugr$TAm/)}}!t`CBL_O+!G}@$^*b!X-'
+      in_machine: false
+    - serial: '@Uge8dvm/)}}!u(&LMHT9NG}y$NSON'
+      in_machine: false
+    - serial: '@Uge8Oqm/)}}!f5%RMZNDQXj1Px2><'
+      in_machine: false
+    - serial: '@Ugv?-o2}TYgOpXp3jVe^55_PCyLytO%+EgA?DpW00IRp'
+      in_machine: false
+    - serial: '@UgggUGFme!KI%ZI4R87>O78R*@s4%EGs5_`xs9y*'
+      in_machine: false
+    - serial: '@UgxFw!2}TYg%%2GwjVjcl4wa}#<wSkz3~CN459$;u7pffU9qJwe'
+      in_machine: false
+    - serial: '@Ugb)KvFme##l3}Pcs!)wORH7oa4^<DfsXC}ps8Xm{s9y*'
+      in_machine: false
+    - serial: '@UgbV{rFme!KY9!ETRG/`es7U=oO==A44(b%@7HS*<'
+      in_machine: false
+    - serial: '@UgggUGFme!KHa<{kR87>O8nviLy+gG_eQFNs4k`~S7AhqI'
+      in_machine: false
+    - serial: '@UgfIh4Fme!K?k`YjRG/`es74JPdelEuKh!?dr{19cp!%R%p?)C%'
+      in_machine: false
+    - serial: '@Ugr$oHm/)}}!sO4OMHQ-jZ$R-I00'
+      in_machine: false
+    - serial: '@Uge92<m/)}}!stn$LshDMaX`Bp00'
+      in_machine: false
+    - serial: '@Uge9B?m/)}}!hHImLRG4LaX/4)00'
+      in_machine: false
+    - serial: '@Ugr$N8m/)}}!c_gBLp/zzG}?rkV3H{S'
+      in_machine: false
+    - serial: '@Ugr$ZCm/)}}!rX75L_O+!G}y$NU=ms)1po'
+      in_machine: false
+    - serial: '@Uge8Usm/)}}!o;nhMZNDQ=uqz)4FC'
+      in_machine: false
+    - serial: '@Ugr$rIm/)}}!r<7TM!l~mXj1Q^!6JA8'
+      in_machine: false
+    - serial: '@Uge8;)m/)}}!psIe>U}*yhk73k73m8A'
+      in_machine: false
+    - serial: '@Ug#2fK2}TYgOg~Uc)TG{_YNB?b=A!<gYDcq0d;k'
+      in_machine: false
+    - serial: '@Ugr$ZCm/)}}!sNN2K/Shxu>k'
+      in_machine: false
+    - serial: '@Ug#2fK2}TYgjGhEqiCWY=R8CYp)Ol3x-T(j'
+      in_machine: false
+    - serial: '@UgzR8/2}TYgjQkG@jVe^49#yG1s9C6WsCoz'
+      in_machine: false
+    - serial: '@Ugv?-o2}TYg%+?ATjVe^47S*VsLXTRB+SDG@DAX-fF9Z'
+      in_machine: false
+    - serial: '@UgeU_{Fme!KW;IY~RG}7?sG&oXYKa<yii6sNs)Z_t00'
+      in_machine: false
+    - serial: '@UgdhV<Fme!KycW=CRG/))s74JHid0I}NmQrapkkqNp@v@o'
+      in_machine: false
+    - serial: '@Uguq~c2}TYg%%%hyjVe^57L}++-9*hqZR!px6e<_$7iu2@'
+      in_machine: false
+    - serial: '@Ugct)%Fme!Kur/<WRG/))s7QrGbt(=j4{8<a7Xk'
+      in_machine: false
+    - serial: '@UgdhV<Fme!Kcu!DiRG/*Fs74JHiquF{P1H%$q{g7?p!%TxpkkrMp~4~n'
+      in_machine: false
+    - serial: '@Ugr$WBm/)}}!sLITMh$9xZ$O1wUrYc'
+      in_machine: false
+    - serial: '@Ug#2fK2}TYg3@p$/)S$wlQlV<2_M*lZRG3s)gQ^/P4OxK$00'
+      in_machine: false
+    - serial: '@Uge8Cmm/)}}!e/ApL_I2vLA6fBPQ6dPGN{%Db=IJ2M*~NGNEQG'
+      in_machine: false
+    - serial: '@Ug#2fK2}TYgOr{K4i7M0yg9@K2X;8lms&=~o'
+      in_machine: false
+    - serial: '@UgfIh4Fme!KvRqJTRG/{psG&lUI*AH{T7znZDu)0'
+      in_machine: false
+    - serial: '@UgxFw!2}TYg4BiPEjVjcl4i%}Ks801ktwQxeg+uK_00'
+      in_machine: false
+    - serial: '@Ugv?-o2}TYgOuhmdjVe^44%MjPLXSF$>eL-nDAX?0I/K'
+      in_machine: false
+    - serial: '@Ugb)KvFme!Ks((;vRG}7?s75_19_k%xQ*TgrP<c?VP_<C$5C'
+      in_machine: false
+    - serial: '@Ugydj=2}TYgO!NsFjVjcl64j{TLXVn>+EgFZD%34hI@Ayc00'
+      in_machine: false
+    - serial: '@Ugd_t@Fme!K{7leaRG}i(7ZnFJ3zZT9'
+      in_machine: false
+    - serial: '@Uguq~c2}TYgjI;&{jVe^4BGnTW2Gs/33zZIa4*>'
+      in_machine: false
+    - serial: '@Ugv?-o2}TYgj5JVbRG/*lsG&lUnu&Ue+SDFYDby%bF4Q^%'
+      in_machine: false
+  seen_eridium_logs: 1
+globals: 
+  time_of_day: Day
+  highest_unlocked_vault_hunter_level: 5
+  vault_hunter_level: 5
+  worldchange_has_sight: FALSE
+  movegrant_glide: TRUE
+  movegrant_grapplegrabber: TRUE
+  movegrant_ordonitegloves: TRUE
+  lockdownlifted: TRUE
+  introlights1: TRUE
+  introlights2: TRUE
+  introlights3: TRUE
+  introlights4: TRUE
+  movegrant_echolocation: TRUE
+  prologue_completed: TRUE
+  mainmissioncomplete: TRUE
+  repkit_unlocked: TRUE
+  event_colosseum_visited: 1
+  city_burritochallenge_completed: FALSE
+stats: 
+  achievements: 
+    01_level_30: 1
+    02_level_50: 1
+    03_uvh_5: 1
+    04_cosmetics_collect: 95
+    05_vehicles_collect: 8
+    10_worldevents_colosseum: 1
+    12_worldevents_meteor: 1
+    13_contracts_complete: 1
+    14_discovery_grasslands: 53
+    15_discovery_mountains: 43
+    16_discovery_shatteredlands: 24
+    17_discovery_city: 17
+    19_vaultguardian_defeat: 
+      19_vaultguardian_grasslands: 1
+      19_vaultguardian_mountains: 1
+      19_vaultguardian_shatteredlands: 1
+    20_missions_survivalist: 2
+    22_missions_electi: 1
+    23_missions_claptrap: 2
+    24_missions_side: 31
+    25_missions_grasslands: 1
+    26_missions_mountains: 1
+    27_missions_shatteredlands: 1
+    28_missions_elpis: 1
+    29_missions_main: 1
+  challenge: 
+    kills_all: 7985
+    general_kill_enemies: 7930
+    general_kill_badass: 449
+    general_kill_corrupted: 59
+    general_kill_crit: 2000
+    general_kill_melee: 8
+    general_kill_dashing: 836
+    general_kill_airborne: 1000
+    assault_kill: 1634
+    assault_hit_crit: 7500
+    assault_kill_crit: 517
+    assault_kill_crouched: 193
+    assault_kill_scoped: 39
+    assault_kill_secondwind: 8
+    smg_kill: 1478
+    smg_hit_crit: 10000
+    smg_kill_crit: 418
+    smg_kill_secondwind: 5
+    smg_kill_dashing: 162
+    shotgun_kill: 1914
+    shotgun_hit_crit: 5000
+    shotgun_kill_crit: 621
+    shotgun_kill_close: 121
+    shotgun_kill_distant: 351
+    shotgun_bigshot: 1
+    shotgun_kill_secondwind: 13
+    shotgun_kill_dashing: 180
+    sniper_kill: 2000
+    sniper_hit_crit: 4500
+    sniper_kill_crit: 750
+    sniper_kill_distant: 63
+    sniper_kill_oneshot: 150
+    sniper_kill_unaware: 300
+    sniper_kill_unscoped: 200
+    sniper_bigshot: 1
+    sniper_kill_secondwind: 52
+    pistol_kill: 1488
+    pistol_hit_crit: 5000
+    pistol_kill_crit: 423
+    pistol_kill_scoped: 36
+    pistol_kill_gliding: 258
+    pistol_kill_secondwind: 7
+    killenemy_grenade: 29
+    killenemy_grenade_amp: 29
+    shield_take_damage: 1447588
+    shield_kills: 26
+    shield_pickup_boosters: 770
+    shield_pickup_shards: 4
+    shield_kills_amp: 500
+    repkit_uses: 422
+    repkit_healself: 100888
+    repkit_kills: 34
+    repkit_lifesteal: 895166
+    loot_whites: 108
+    loot_greens: 200
+    loot_blues: 150
+    loot_purples: 75
+    loot_legendaries: 25
+    loot_weapons: 500
+    loot_gadgets: 200
+    loot_shields: 200
+    loot_repkits: 200
+    loot_classmods: 200
+    loot_enhancements: 200
+    loot_redchest: 89
+    loot_anylootable: 164
+    killenemyarmy_bandits: 3485
+    killenemyarmy_creatures: 888
+    killenemyarmy_order: 2658
+    killenemytype_psycho: 823
+    killenemytype_guntoter: 1250
+    killenemytype_splice: 562
+    killenemytype_meathead: 183
+    killenemytype_phalanx: 109
+    killenemytype_bat: 100
+    killenemytype_beast: 25
+    killenemytype_cat: 320
+    killenemytype_creep: 194
+    killenemytype_pangolin: 235
+    killenemytype_thresher: 14
+    killenemytype_soldier: 912
+    killenemytype_striker: 534
+    killenemytype_drone: 136
+    killenemytype_leader: 164
+    killenemytype_brute: 292
+    killenemytype_grunt: 539
+    revivepartner: 9
+    secondwind: 101
+    secondwindbadassboss: 24
+    getcash: 2053670
+    geteridium: 2340
+    kill_elemental_corrosive: 5
+    kill_elemental_cryo: 11
+    kill_elemental_fire: 18
+    kill_elemental_radiation: 17
+    kill_elemental_shock: 26
+    kill_2_status: 5
+    manufacturer_borg_criticalhits: 1500
+    manufacturer_borg_multikills: 217
+    manufacturer_borg_kills: 215
+    manufacturer_daedalus_multiloader_assault: 4
+    manufacturer_daedalus_multiloader_pistol: 118
+    manufacturer_daedalus_multiloader_sniper: 400
+    manufacturer_daedalus_multiloader_smg: 24
+    manufacturer_daedalus_kills: 1637
+    manufacturer_jakobs_grenadecrits: 400
+    manufacturer_jakobs_oneshot: 500
+    manufacturer_jakobs_quickdraw: 350
+    manufacturer_jakobs_ricochetkills: 150
+    manufacturer_jakobs_kills: 2000
+    manufacturer_jakobs_underbarrel_kills: 1
+    manufacturer_maliwan_status_radiation: 1
+    manufacturer_order_killorder: 32
+    manufacturer_order_fullcharge_kills: 4
+    manufacturer_order_halfcharge_kills: 43
+    manufacturer_order_oneshot_kills: 31
+    manufacturer_order_kills: 60
+    manufacturer_tediore_kills: 9
+    manufacturer_torgue_impact_kills: 750
+    manufacturer_torgue_sticky_kills: 326
+    manufacturer_vladof_kills: 108
+    spareparts_atlas_tracker_pucks: 4
+    spareparts_cov_overheated: 158
+    spareparts_cov_not_overheated: 600
+    manufacturer_borg_loyalty: 215
+    manufacturer_daedalus_loyalty: 1641
+    manufacturer_jakobs_loyalty: 3309
+    manufacturer_order_loyalty: 60
+    manufacturer_tediore_loyalty: 9
+    manufacturer_vladof_loyalty: 108
+    siren_death_tiered: 56
+    siren_levelup: 50
+    exo_levelup: 30
+    gravitar_levelup: 30
+    paladin_levelup: 30
+    economy_maxheld_cash: 1
+    economy_maxheld_morecash: 1
+    economy_sellloot: 500
+    economy_upgrade_weaponslots: 1
+    economy_upgrade_inventory: 1
+    economy_firmware_set: 1
+    mission_main_all: 18
+    mission_epilogue: 1
+    mission_uvh_1a: 1
+    mission_uvh_1b: 1
+    mission_uvh_1c: 1
+    mission_uvh_2a: 1
+    mission_uvh_2b: 1
+    mission_uvh_2c: 1
+    mission_uvh_2d: 1
+    mission_uvh_3a: 1
+    mission_uvh_3b: 1
+    mission_uvh_3c: 1
+    mission_uvh_3d: 1
+    mission_uvh_4a: 1
+    mission_uvh_4b: 1
+    mission_uvh_4c: 1
+    mission_uvh_4d: 1
+    mission_uvh_5a: 1
+    mission_uvh_5b: 1
+    mission_uvh_5c: 1
+    uvh_1_finalchallenge: 1
+    uvh_2_finalchallenge: 1
+    uvh_3_finalchallenge: 1
+    uvh_4_finalchallenge: 1
+    uvh_5_finalchallenge: 1
+  openworld: 
+    activities: 
+      safehouses: 
+        safehouse_grasslands_1: 1
+        safehouse_grasslands_2: 1
+        safehouse_grasslands_3: 1
+        safehouse_grasslands_4: 1
+        safehouse_mountains_1: 1
+        safehouse_mountains_2: 1
+        safehouse_mountains_3: 1
+        safehouse_mountains_4: 1
+        safehouse_shatteredlands_1: 1
+        safehouse_shatteredlands_2: 1
+        safehouse_shatteredlands_3: 1
+        safehouse_city_1: 1
+        safehouse_city_3: 1
+      silos: 
+        silo_grasslands_1: 1
+        silo_grasslands_2: 1
+        silo_grasslands_3: 1
+        silo_mountains_1: 1
+        silo_mountains_2: 1
+        silo_mountains_3: 1
+        silo_shatteredlands_1: 1
+        silo_shatteredlands_3: 1
+      bounties_augur: 
+        augurbounty_grasslands_2: 1
+        augurbounty_mountains_1: 1
+        augurbounty_mountains_2: 1
+        augurbounty_shatteredlands_1: 1
+        augurbounty_shatteredlands_2: 1
+        augurbounty_city_1: 1
+      bounties_order: 
+        orderbounty_grasslands_1: 1
+        orderbounty_grasslands_2: 1
+        orderbounty_mountains_2: 1
+      bounties_vanguard: 
+        vanguardbounty_grasslands_1: 1
+        vanguardbounty_grasslands_2: 1
+        vanguardbounty_mountains_1: 1
+        vanguardbounty_mountains_2: 1
+        vanguardbounty_shatteredlands_1: 1
+        vanguardbounty_shatteredlands_2: 1
+    collectibles: 
+      vaultsymbols: 
+        vaultsymbol_grasslands_8: 1
+        vaultsymbol_mountains_12: 1
+        vaultsymbol_uppercity_1: 1
+      evocariums: 
+        evocarium_mountains_4: 1
+      echologs_general: 
+        el_g_grasslands: 
+          gra_gen_07: 1
+          gra_gen_09: 1
+          gra_gen_12: 1
+          gra_gen_20: 1
+          gra_mis_01: 1
+          gra_mis_02: 1
+          gra_mis_05: 1
+          gra_mis_06: 1
+          gra_mis_07: 1
+          gra_mis_09: 1
+          gra_mis_10: 1
+        el_g_mountains: 
+          mtn_gen_02: 1
+          mtn_gen_03: 1
+          mtn_gen_04: 1
+          mtn_gen_10: 1
+          mtn_gen_23: 1
+          mtn_gen_24: 1
+          mtn_gen_28: 1
+        el_g_shatteredlands: 
+          sha_gen_02: 1
+          sha_gen_03: 1
+          sha_gen_05: 1
+          sha_gen_09: 1
+          sha_gen_10: 1
+          sha_gen_11: 1
+          sha_gen_17: 1
+          sha_gen_18: 1
+          sha_gen_21: 1
+          sha_gen_26: 1
+          sha_gen_27: 1
+          sha_mis_03: 1
+          sha_mis_04: 1
+          sha_mis_08: 1
+          sha_mis_09: 1
+        el_g_city: 
+          city_gen_11: 1
+          city_gen_22: 1
+          city_mis_01: 1
+          city_mis_16: 1
+      echologs_arjay: 
+        el_a_grasslands: 
+          gra_arj_02: 1
+        el_a_shatteredlands: 
+          sha_arj_02: 1
+        el_a_city: 
+          city_arj_01: 1
+          city_arj_02: 1
+      echologs_vaulthunter: 
+        el_vh_grasslands: 
+          gra_vh_05: 1
+          gra_vh_10: 1
+        el_vh_mountains: 
+          mtn_vh_05: 1
+          mtn_vh_08: 1
+        el_vh_shatteredlands: 
+          sha_vh_04: 1
+          sha_vh_05: 1
+          sha_vh_10: 1
+      vaultdoor: 
+        vaultdoor_grasslands: 1
+        vaultdoor_mountains: 1
+        vaultdoor_shatteredlands: 1
+      vaultlock: 
+        vaultlock_grasslands: 1
+        vaultlock_mountains: 1
+        vaultlock_shatteredlands: 1
+      vaultkey_grasslands: 
+        vaultkey_a_grasslands: 1
+        vaultkey_b_grasslands: 1
+        vaultkey_c_grasslands: 1
+      vaultkey_mountains: 
+        vaultkey_a_mountains: 1
+        vaultkey_b_mountains: 1
+        vaultkey_c_mountains: 1
+      vaultkey_shatteredlands: 
+        vaultkey_a_shatteredlands: 1
+        vaultkey_b_shatteredlands: 1
+        vaultkey_c_shatteredlands: 1
+      vaultpower_grasslands: 1
+      vaultpower_mountains: 1
+      vaultpower_shatteredlands: 1
+  shinygear: 
+    base: 
+      shiny_convergence: 1
+      shiny_prince: 1
+      shiny_stray: 1
+      shiny_bod: 1
+      shiny_luty: 1
+      shiny_phantom_flame: 1
+      shiny_hellwalker: 1
+      shiny_slugger: 1
+      shiny_boomslang: 1
+      shiny_kaleidosplode: 1
+      shiny_rocketreload: 1
+      shiny_rubysgrasp: 1
+      shiny_anarchy: 1
+      shiny_bugbear: 1
+      shiny_potatothrower: 1
+      shiny_queensrest: 1
+      shiny_roach: 1
+      shiny_lucian: 1
+      shiny_wombocombo: 1
+      shiny_finnty: 1
+      shiny_stopgap: 1
+  spawncontrol: 
+    spawned_loot: 7
+  hud: 
+    step_zero: 1
+    step_one: 1
+    step_three: 1
+    step_four: 1
+    step_five: 1
+    step_six: 1
+    remove_all_steps: 1
+  tutorial: 
+    climb: 1
+    ground_pound: 1
+    revive: 1
+    shield: 1
+    echo_location: 1
+    vault_tracking: 1
+    activity_safehouse_discovery: 1
+    activity_safehouse_capture: 1
+    activity_crawler_discovery: 1
+    activity_silo_discovery: 1
+    activity_silo_capture: 2
+    activity_augermine_discovery: 1
+    activity_orderbunker_discovery: 1
+    activity_drillsite_discovery: 1
+    collectible_vaultsymbol_discovery: 1
+    collectible_echologgeneral_discovery: 1
+    collectible_echologarjay_discovery: 1
+    collectible_echologvh_discovery: 1
+    collectible_evocarium_discovery: 1
+    collectible_safe_discovery: 1
+    collectible_vaultpower_discovery: 1
+    misc_combatchest_discovery: 1
+    city_locust_gas_dispenser_unlocked: 1
+    vehicle: 1
+    gamesystem_respecmachine: 1
+    glide: 1
+    augermines: 1
+    orderbunkers: 1
+  regions: 
+    city_regiona: 
+      discovered: 1
+      region_kills: 123
+    city_regionb: 
+      discovered: 1
+    city_regionc: 
+      discovered: 1
+      region_kills: 172
+    grasslands_regiona: 
+      discovered: 1
+      region_kills: 192
+    grasslands_regionb: 
+      discovered: 1
+      region_kills: 125
+    grasslands_regionc: 
+      discovered: 1
+      region_kills: 96
+    grasslands_regiond: 
+      discovered: 1
+      region_kills: 655
+    grasslands_regione: 
+      discovered: 1
+      region_kills: 55
+    mountains_regiona: 
+      discovered: 1
+      region_kills: 359
+    mountains_regionb: 
+      discovered: 1
+      region_kills: 519
+    mountains_regionc: 
+      discovered: 1
+      region_kills: 18
+    mountains_regiond: 
+      discovered: 1
+      region_kills: 129
+    mountains_regione: 
+      discovered: 1
+      region_kills: 68
+    shatteredlands_regiona: 
+      discovered: 1
+      region_kills: 1791
+    shatteredlands_regionb: 
+      discovered: 1
+      region_kills: 514
+    shatteredlands_regionc: 
+      discovered: 1
+      region_kills: 55
+    shatteredlands_regiond: 
+      discovered: 1
+      region_kills: 343
+    shatteredlands_regione: 
+      discovered: 1
+      region_kills: 100
+missions: 
+  remote_sets: 
+    missionset_side_grasslandsa: 
+      missions: 
+        side_grasslands_sumofhisparts: 
+          status: Active
+          objectives: 
+            findbody: 
+              status: Active
+  tracked_missions: 
+  - Mission_Side_TheCure
+  - none
+  - none
+  local_sets: 
+    missionset_main_prisonprologue: 
+      status: completed
+      missions: 
+        mission_main_prisonprologue: 
+          status: completed
+          final: 
+            obj_firstswim_endstate: completed
+    missionset_zoneactivity_safehouse: 
+      missions: 
+        zoneactivity_grasslands_safehousemain: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+            find_the_datapad_endstate: completed
+            claim_the_command_console_endstate: completed
+        zoneactivity_mountains_safehouse3: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_city_safehouse1: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_city_safehouse3: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_grasslands_safehouse2: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_grasslands_safehouse3: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_grasslands_safehouse4: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_mountains_safehouse1: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_mountains_safehouse2: 
+          status: completed
+          final: 
+            claim_the_command_console_endstate: completed
+            fact_lightson: TRUE
+        zoneactivity_mountains_safehouse4: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_shatteredlands_safehouse1: 
+          status: completed
+        zoneactivity_shatteredlands_safehouse2: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_shatteredlands_safehouse3: 
+          status: completed
+          final: 
+            fact_lightson: TRUE
+        zoneactivity_city_safehouse2: 
+          status: Active
+          cursorposition: 1
+          objectives: 
+            datapadwaypoint: 
+              status: Deactivated_PostFinished
+            find_the_datapad: 
+              status: Completed_PostFinished
+            getclosetodatapad: 
+              status: Deactivated_PostFinished
+            claim_the_command_console: 
+              status: Active
+            getclosetostation: 
+              status: Active
+            datapadwaypoint_0: 
+              status: dormant
+    missionset_main_city3: 
+      status: completed
+      missions: 
+        mission_main_city3: 
+          status: completed
+          final: 
+            killtimekeeper_endstate: completed
+            killtimekeeper_guardian_endstate: completed
+    missionset_main_shatteredlands3: 
+      status: completed
+      missions: 
+        mission_main_shatteredlands3: 
+          status: completed
+          final: 
+            killrip_fortfrontbadass_endstate: completed
+            gotoramp_endstate: completed
+            shootbomb_endstate: completed
+            rampillar_endstate: completed
+            turnonramp_endstate: completed
+            enterfortress_endstate: completed
+            killboss_endstate: completed
+    missionset_main_mountains3: 
+      status: completed
+      missions: 
+        mission_main_mountains3: 
+          status: completed
+          final: 
+            obj_destroydoorlocks_endstate: completed
+            invis_obj_waypointforwayback_endstate: completed
+            obj_killcommander_endstate: completed
+            obj_lootcommandersbolt_endstate: completed
+    missionset_main_grasslands3: 
+      status: completed
+      missions: 
+        mission_main_grasslands3: 
+          status: completed
+          final: 
+            gettosaftey_endstate: completed
+            salvagelocusts_endstate: completed
+            advancetofortress_endstate: completed
+            opengate_endstate: completed
+            kill_commander_endstate: completed
+            enterfortress_endstate: completed
+            findairshiphangar_endstate: completed
+            bosswaypoint03_endstate: completed
+            enter_commander_arena_endstate: completed
+    missionset_main_mountains2b: 
+      status: completed
+      missions: 
+        mission_main_mountains2b: 
+          status: completed
+          final: 
+            obj_findawayin_endstate: completed
+            obj_overarching_findphase_endstate: completed
+    missionset_main_beach: 
+      status: completed
+      missions: 
+        mission_main_beach: 
+          status: completed
+          final: 
+            melee_the_door_0_endstate: completed
+            reach_village_endstate: completed
+            use_glide_to_reach_exit_endstate: completed
+            destroy_bolt_1_endstate: completed
+            destroy_bolt_3_endstate: deactivated
+            destroy_bolt_2_endstate: deactivated
+            activate__cl4ptps_safehouse_endstate: completed
+    missionset_vault_grasslands: 
+      status: completed
+      missions: 
+        mission_side_grasslandsvault: 
+          status: completed
+          final: 
+            lootvaultpower_endstate: completed
+            defeatinceptus_endstate: completed
+    missionset_side_shatteredlandsa: 
+      missions: 
+        mission_side_agreatdisturbance: 
+          mission_giver_ui_flags: 
+            2: 1
+          status: Available
+        mission_side_vending: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 3
+          final: 
+            talkstreamsstart_endstate: completed
+            buyback_inputcode_endstate: completed
+          objectives: 
+            talkstreamsstart: 
+              status: Completed_PostFinished
+            beach_inputcode: 
+              status: WaitingOnMission
+            beach_killcreature: 
+              status: WaitingOnMission
+            buyback_inputcode: 
+              status: Completed_PostFinished
+            buysomething: 
+              status: WaitingOnMission
+            checksymbol: 
+              status: Active
+            crushloopstart: 
+              status: Completed_PostFinished
+            customer_attackmachine: 
+              status: WaitingOnDependencies
+            customer_hit_entercode: 
+              status: WaitingOnDependencies
+            customer_hitcustomer: 
+              status: WaitingOnDependencies
+            customer_hitmachine: 
+              status: WaitingOnDependencies
+            customer_kill_entercode: 
+              status: WaitingOnDependencies
+            enter_the_lair: 
+              status: WaitingOnMission
+            findclues: 
+              status: Active
+            findzanepicture: 
+              status: WaitingOnMission
+            followarrow1: 
+              status: WaitingOnDependencies
+            followredwire: 
+              status: WaitingOnMission
+            give_picture_to_zane: 
+              status: WaitingOnMission
+            inputcode: 
+              status: Completed_PostFinished
+            inspectmachine: 
+              status: Completed_PostFinished
+            killmonster: 
+              status: WaitingOnMission
+            seemachine: 
+              status: WaitingOnMission
+            speakcustomer: 
+              status: WaitingOnDependencies
+            take_picture: 
+              status: WaitingOnMission
+            turnoffjukebox: 
+              status: Completed_PostFinished
+            vend_beach: 
+              status: WaitingOnMission
+            inv_buybackapproach: 
+              status: Completed_PostFinished
+            vend_buyback: 
+              status: Completed_PostFinished
+            invisnearbuyback2: 
+              status: Completed_PostFinished
+            inv_customerapproach: 
+              status: Active
+            inv_crushapproach: 
+              status: Completed_PostFinished
+            followarrowvo1: 
+              status: WaitingOnDependencies
+            _beach_killcreature_sub0: 
+              status: WaitingOnMission
+            _beach_killcreature_sub1: 
+              status: WaitingOnMission
+            buy_nosecret: 
+              status: WaitingOnMission
+            nosecretend: 
+              status: WaitingOnMission
+    missionset_main_grasslands2a: 
+      status: completed
+      missions: 
+        mission_main_grasslands2: 
+          status: completed
+          final: 
+            find_zadra_1_endstate: completed
+            kill_the_gunship_endstate: completed
+            invis_fast_complete_generator_endstate: completed
+            enter_slide_quick_complete_endstate: deactivated
+            find_zadra_endstate: completed
+            holder_for_timekeeper_vo_finish_endstate: completed
+            wait_for_zadra_endstate: completed
+            kill_roof_intro_guys_endstate: completed
+            kill_synth_reinforcements_invis_tracker_endstate: deactivated
+            combat_composit_obj_endstate: deactivated
+            find_zadra_0_endstate: completed
+    missionset_zoneactivity_orderbunker: 
+      missions: 
+        zoneactivity_mountains_orderbunker1: 
+          status: Active
+          objectives: 
+            open_the_door: 
+              status: Active
+            explore_the_bunker: 
+              status: WaitingOnMission
+            kill_the_boss: 
+              status: WaitingOnMission
+        zoneactivity_grasslands_orderbunker2: 
+          status: completed
+          final: 
+            open_the_door_endstate: completed
+        zoneactivity_city_orderbunker1: 
+          status: Active
+          objectives: 
+            open_the_door: 
+              status: Active
+            explore_the_bunker: 
+              status: WaitingOnMission
+            enterbunker: 
+              status: WaitingOnMission
+            inv_custominvisibleeventfirstpoweredcore: 
+              status: WaitingOnMission
+            reachintersection: 
+              status: WaitingOnMission
+            inv_obj_reachrightpoweredcore: 
+              status: WaitingOnMission
+            destroyrightpoweredcore: 
+              status: WaitingOnMission
+            inv_obj_reachleftpoweredcore: 
+              status: WaitingOnMission
+            destroyleftpoweredcore: 
+              status: WaitingOnMission
+            inv_custominvisibleevent: 
+              status: WaitingOnMission
+            inv_encountertriggerback: 
+              status: WaitingOnMission
+            kill_the_boss: 
+              status: WaitingOnMission
+        zoneactivity_mountains_orderbunker2: 
+          status: completed
+          final: 
+            open_the_door_endstate: completed
+        zoneactivity_grasslands_orderbunker1: 
+          status: completed
+          final: 
+            open_the_door_endstate: completed
+    missionset_main_shatteredlands2: 
+      status: completed
+      missions: 
+        mission_main_shatteredlands2: 
+          status: completed
+          final: 
+            melee_generator_endstate: completed
+            find_a_power_core_endstate: completed
+            activate_core_chamber_systems_endstate: completed
+            repair_leaders_chamber_critical_systems_endstate: completed
+            restore_flowing_water_to_carcadia_endstate: completed
+            findquent_endstate: completed
+            kill_badass_security_jones_endstate: completed
+            kill_reinforcements_endstate: completed
+            pull_the_device_endstate: completed
+            destroy_the_fuel_endstate: completed
+            save_quent_endstate: deactivated
+            invisechocollection_endstate: completed
+            ppppoutpost1_echo_endstate: completed
+            ppppoutpost2_echo_endstate: completed
+    missionset_main_shatteredlands1: 
+      status: completed
+      cursorposition: 1
+      missions: 
+        mission_main_shatteredlands1: 
+          status: completed
+        mission_main_shatteredlands1b: 
+          status: completed
+          final: 
+            meet_zane_endstate: completed
+            head_to_the_electi_council_chamber_0_endstate: completed
+    missionset_zoneactivity_mine: 
+      missions: 
+        zoneactivity_city_mine1: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+        zoneactivity_mountains_mine1: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+        zoneactivity_mountains_mine2: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+        zoneactivity_shatteredlands_mine2: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+        zoneactivity_shatteredlands_mine1: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+        zoneactivity_grasslands_mine2: 
+          status: completed
+          final: 
+            find_the_entrance_to_the_mine_endstate: completed
+    missionset_main_city1: 
+      status: completed
+      missions: 
+        mission_main_city1: 
+          status: completed
+          final: 
+            talktolilith_endstate: completed
+            entercity_visible_endstate: completed
+            inv_enter_the_city_bc5_endstate: completed
+    missionset_main_elpis: 
+      status: completed
+      missions: 
+        mission_main_elpis: 
+          status: completed
+          final: 
+            clearenemies_pregenerator_endstate: completed
+            inv_interactwithelevator_endstate: completed
+            generatorlight_1: TRUE
+            generatorlight_2: TRUE
+            generatorlight_3: TRUE
+            generatorlight_4: TRUE
+            generatorlight_5: TRUE
+            generatorlight_6: TRUE
+            generatorlight_7: TRUE
+            generatorlight_8: TRUE
+            takeelevator_fixed_endstate: completed
+            escortavatoarch_endstate: completed
+            findlilith_endstate: completed
+    missionset_main_city2: 
+      status: completed
+      missions: 
+        mission_main_city2: 
+          status: completed
+          final: 
+            hack_progress_pt1_endstate: completed
+            openascensionchamber_endstate: completed
+    missionset_main_postgame: 
+      status: completed
+      cursorposition: 3
+      missions: 
+        micro_uvh_blackmarkettutorial: 
+          status: completed
+        micro_uvh_firmwaretransfertutorial: 
+          status: completed
+          exit: Micro_UVH_FirmwareTransferTutorial_GRA_Exit
+        micro_uvh_trueboss: 
+          status: completed
+          exit: Exit
+        micro_uvh_trait: 
+          status: completed
+    missionset_main_city1_b: 
+      status: completed
+      missions: 
+        mission_main_city1_b: 
+          status: completed
+    missionset_main_cityepilogue: 
+      status: completed
+      missions: 
+        mission_main_cityepilogue: 
+          status: completed
+          final: 
+            phasedimensionentered_1st: TRUE
+            defeat_arjay_endstate: completed
+            take_object_endstate: completed
+            inv_openportal_endstate: completed
+            returntomoxxisbar_endstate: completed
+    missionset_main_grasslands1: 
+      status: completed
+      missions: 
+        mission_main_grasslands1: 
+          status: completed
+          final: 
+            meet_nudge_endstate: completed
+            commander_holo_tracker_endstate: completed
+            kill_order_soldiers_endstate: completed
+            talk_with_conway_endstate: completed
+            scan_vehicle_endstate: completed
+            get_close_to_contra_2_endstate: deactivated
+            get_close_to_contra_1_endstate: deactivated
+            get_close_to_contra_4_endstate: deactivated
+            get_close_to_contra_3_endstate: deactivated
+            reach_the_lieutenant_endstate: completed
+            return_to_outbounder_hq_endstate: completed
+    missionset_main_grasslands2b: 
+      status: completed
+      missions: 
+        mission_main_grasslands2b: 
+          status: completed
+          final: 
+            invisunderairship_endstate: completed
+            removedebris_endstate: completed
+            kill_factory_boss_endstate: completed
+            gettohq_endstate: completed
+            evacuateship_endstate: completed
+    missionset_main_mountains1: 
+      status: completed
+      missions: 
+        mission_main_mountains1: 
+          status: completed
+    missionset_main_mountains2a: 
+      status: completed
+      missions: 
+        mission_main_mountains2: 
+          status: completed
+    missionset_main_searchforlilith: 
+      status: completed
+      missions: 
+        mission_main_searchforlilith: 
+          status: completed
+          final: 
+            sfl_activate_space_elevator_endstate: completed
+            sfl_talk_to_amara_endstate: completed
+    missionset_side_grasslandsa: 
+      missions: 
+        grasslands_side_murdermystery_beckon: 
+          status: Active
+          objectives: 
+            encounter_outside_: 
+              status: WaitingOnDependencies
+            survivor_calls_for_help: 
+              status: Active
+            encounter_not_complete_dialogue_: 
+              status: WaitingOnDependencies
+            head_to_the_survivors_location: 
+              status: WaitingOnMission
+            newobjective: 
+              status: WaitingOnMission
+        grasslands_side_salvagerippertunnelsintro: 
+          status: completed
+        mission_side_thecure: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 11
+          state: 
+            travel_to_the_cliffs_fruit_2_endstate: completed
+            travel_to_the_cliffs_fruit_4_endstate: failed
+            travel_to_the_cliffs_fruit_3_endstate: failed
+            travel_to_cliffs_fruit1_endstate: failed
+            grab_pod2_endstate: completed
+            grab_pod1_endstate: completed
+            grab_pod4_endstate: completed
+            grab_pod3_endstate: completed
+            remove_seeds_from_the_seed_pod_endstate: completed
+            drop_egg_endstate: deactivated
+            place_geyser_egg_in_the_seed_pod_endstate: completed
+          objectives: 
+            find_a_geyser: 
+              status: Completed_PostFinished
+            gather_cat_scent_glands: 
+              status: Completed_PostFinished
+              updatecount: 9
+            gather_creep_seed_pods: 
+              status: Completed_PostFinished
+              updatecount: 4
+            grab_a_red_geyser_egg_failed: 
+              status: Completed_PostFinished
+              updatecount: 1
+            grapple_geyser_egg: 
+              status: Completed_PostFinished
+              updatecount: 1
+            kill_badass_racke: 
+              status: Completed_PostFinished
+              updatecount: 1
+            kill_rackes: 
+              status: Completed_PostFinished
+              updatecount: 10
+            place_a_red_geyser_nugget_in_the__fruit: 
+              status: Completed_PostFinished
+            place_seed_pod_on_the_workstation: 
+              status: Completed_PostFinished
+            remove_seeds_from_the_fruit: 
+              status: Completed_PostFinished
+            return_to_moonshiner: 
+              status: Completed_PostFinished
+            talk_to_moonshiner: 
+              status: Completed_PostFinished
+            travel_to_the_cilffs: 
+              status: Completed_PostFinished
+              updatecount: 4
+            unclog_the_geyser: 
+              status: Completed_PostFinished
+            _travel_to_the_cilffs_sub3: 
+              status: Completed_PostFinished
+            travel_to_the_cliffs_fruit_4: 
+              status: Failed_PostFinished
+            travel_to_the_cliffs_fruit_3: 
+              status: Failed_PostFinished
+            travel_to_the_cliffs_fruit_2: 
+              status: Completed_PostFinished
+            travel_to_cliffs_fruit1: 
+              status: Failed_PostFinished
+            _travel_to_the_cilffs_sub0: 
+              status: Completed_PostFinished
+            _travel_to_the_cilffs_sub1: 
+              status: Completed_PostFinished
+            _travel_to_the_cilffs_sub2: 
+              status: Completed_PostFinished
+            leave_moonshiner: 
+              status: Completed_PostFinished
+            waypoint_on_fruit_2: 
+              status: Completed_PostFinished
+            spawn_badass_bat: 
+              status: Completed_PostFinished
+            grab_pod4: 
+              status: Completed_PostFinished
+            grab_pod3: 
+              status: Completed_PostFinished
+            grab_pod2: 
+              status: Completed_PostFinished
+            grab_pod1: 
+              status: Completed_PostFinished
+            _gather_creep_seed_pods_sub3: 
+              status: Completed_PostFinished
+            _gather_creep_seed_pods_sub2: 
+              status: Completed_PostFinished
+            _gather_creep_seed_pods_sub1: 
+              status: Completed_PostFinished
+            _gather_creep_seed_pods_sub0: 
+              status: Completed_PostFinished
+            waypoint_on_fruit_4: 
+              status: Failed_PostFinished
+            waypoint_on_fruit_3: 
+              status: Failed_PostFinished
+            waypoint_on_fruit_1: 
+              status: Failed_PostFinished
+            remove_seeds_from_the_seed_pod: 
+              status: Completed_PostFinished
+            punch_seed_pod: 
+              status: Deactivated_PostFinished
+            seed_pod_nag_1: 
+              status: Deactivated_PostFinished
+            leave_shack_vo_beer_name: 
+              status: Completed_PostFinished
+            _place_geyser_egg_in_the_seed_pod_sub0: 
+              status: Completed_PostFinished
+            place_geyser_egg_in_the_seed_pod: 
+              status: Completed_PostFinished
+              updatecount: 2
+            _place_geyser_egg_in_the_seed_pod_sub1: 
+              status: Completed_PostFinished
+            drop_egg: 
+              status: Deactivated_PostFinished
+            find_cats: 
+              status: Deactivated_PostFinished
+            return_to_moonshiner_glands: 
+              status: Active
+            administer_the_cure: 
+              status: WaitingOnMission
+            kill_party_rippers: 
+              status: WaitingOnMission
+            put_scent_glands_in_the_seed_pod: 
+              status: WaitingOnDependencies
+            shoot_the_keg: 
+              status: WaitingOnMission
+            use_the_mic: 
+              status: WaitingOnMission
+        grasslands_side_claptrapofpandora: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 1
+          objectives: 
+            kill_the_guard: 
+              status: Completed_PostFinished
+            head_to_order_camp: 
+              status: Completed_PostFinished
+            acquire_the_keycard: 
+              status: Completed_PostFinished
+            retrieve_the_portrait: 
+              status: Active
+            locate_the_supply_building_: 
+              status: Active
+            newobjective: 
+              status: dormant
+            newobjective_0: 
+              status: Active
+            newobjective_2: 
+              status: Active
+            newobjective_1: 
+              status: dormant
+            adjust_solar_panels: 
+              status: WaitingOnMission
+            destroy_the_toilet: 
+              status: WaitingOnMission
+            find_a_way_inside_the_bunker: 
+              status: WaitingOnMission
+            find_an_entrance_to_the_depot: 
+              status: WaitingOnDependencies
+            find_the_crimson_resistance_asset: 
+              status: WaitingOnMission
+            find_vr0n1cas_voice_module: 
+              status: WaitingOnMission
+            head_to_bunker: 
+              status: WaitingOnMission
+            head_to_bunker_0: 
+              status: WaitingOnMission
+            head_to_claptraps_camp: 
+              status: WaitingOnMission
+            place_the_items_: 
+              status: WaitingOnMission
+            retrieve_the_mask: 
+              status: WaitingOnMission
+            rid_the_past_with_a_bang: 
+              status: WaitingOnMission
+            scale_the_solar_array: 
+              status: WaitingOnMission
+            take_and_place_the_explosives_: 
+              status: WaitingOnMission
+            take_vr0n1cas_voice_module: 
+              status: WaitingOnMission
+            use_keycard_main_entrance: 
+              status: WaitingOnDependencies
+            players_find_secret_console: 
+              status: WaitingOnDependencies
+    missionset_side_postgame: 
+      cursorposition: 1
+    missionset_zoneactivity_crawler: 
+      missions: 
+        zoneactivity_mountains_crawler2: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+        zoneactivity_mountains_crawler4: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+        zoneactivity_mountains_crawler1: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+        zoneactivity_grasslands_crawler3: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+        zoneactivity_shatteredlands_crawler1: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+        zoneactivity_shatteredlands_crawler2: 
+          status: Active
+          objectives: 
+            power_up_the_crawler: 
+              status: Active
+            find_the_vehicle_part: 
+              status: WaitingOnMission
+    missionset_zoneactivity_drillsite: 
+      missions: 
+        zoneactivity_grasslands_drillsite1: 
+          status: completed
+        zoneactivity_grasslands_drillsite2: 
+          status: completed
+        zoneactivity_mountains_drillsite1: 
+          status: completed
+        zoneactivity_mountains_drillsite2: 
+          status: completed
+        zoneactivity_shatteredlands_drillsite1: 
+          status: completed
+        zoneactivity_shatteredlands_drillsite2: 
+          status: completed
+    missionset_zoneactivity_silo: 
+      missions: 
+        zoneactivity_mountains_silo3: 
+          status: completed
+        zoneactivity_grasslands_silo2: 
+          status: completed
+        zoneactivity_grasslands_silo3: 
+          status: completed
+        zoneactivity_mountains_silo1: 
+          status: completed
+        zoneactivity_mountains_silo2: 
+          status: completed
+        zoneactivity_grasslands_silo1: 
+          status: completed
+        zoneactivity_shatteredlands_silo1: 
+          status: completed
+        zoneactivity_shatteredlands_silo3: 
+          status: completed
+    missionset_side_cityb: 
+      missions: 
+        mission_side_whatlurksbeneath: 
+          status: completed
+        mission_side_onegassyissue: 
+          status: completed
+    missionset_vault_mountains: 
+      status: completed
+      missions: 
+        mission_side_vault_glide: 
+          status: completed
+          final: 
+            bossfight_endstate: completed
+    missionset_vault_shatteredlands: 
+      status: completed
+      missions: 
+        mission_side_resonatorvault: 
+          status: completed
+          final: 
+            defeatshatteredlandsvaultguardian_endstate: completed
+    missionset_micro_shatteredlandsb: 
+      missions: 
+        micro_shattered_ep_mole: 
+          status: completed
+          final: 
+            placedevices_endstate: completed
+            activatedevices_endstate: completed
+        micro_shattered_hof1: 
+          ui_flags: 1
+          status: Active
+          objectives: 
+            _findnahelilogs_sub0: 
+              status: Active
+            reachecholog1: 
+              status: Active
+            findechologs: 
+              status: Active
+            fight_naheli: 
+              status: WaitingOnMission
+            pick_up_the_bolt: 
+              status: WaitingOnMission
+            findnahelislogs: 
+              status: WaitingOnMission
+            _findnahelislogs_sub0: 
+              status: WaitingOnMission
+            _findnahelislogs_sub1: 
+              status: WaitingOnMission
+            _findnahelislogs_sub2: 
+              status: WaitingOnMission
+            reachecholog2: 
+              status: WaitingOnMission
+            reachecholog5: 
+              status: WaitingOnMission
+            find_naheli: 
+              status: WaitingOnMission
+        micro_shattered_ep_agri: 
+          status: completed
+    missionset_side_shatteredlandsb: 
+      missions: 
+        mission_side_electifactionmission1: 
+          status: completed
+          final: 
+            findcrates_endstate: completed
+            opencrates_endstate: completed
+            leavecratearea: completed
+            reachseabase: completed
+            foundboomsticks: completed
+            placedbombsship2: completed
+            placedbombsship3: completed
+            placedbombsship1: completed
+            killmeatmeat_endstate: completed
+    missionset_side_mountainsd: 
+      missions: 
+        mission_side_planetaryescape_intro4: 
+          status: completed
+        mission_side_planetaryescape: 
+          status: completed
+          final: 
+            break_open_machine_1_endstate: completed
+            fix_conmans_machine_endstate: completed
+            break_open_machine_2_endstate: completed
+            break_open_machine_3_endstate: completed
+            enter_the_rift_endstate: completed
+            quick_enter_rift_complete_endstate: completed
+            punch_wrapup_endstate: deactivated
+    missionset_side_grasslandsb: 
+      missions: 
+        mission_side_heist: 
+          status: completed
+          final: 
+            take_a_walk_with_shim_endstate: completed
+            turn_off_power_relays_endstate: completed
+            empty_holder_to_fail_relay_obj_endstate: deactivated
+            single_pickup_for_a_dumb_pickup_endstate: completed
+    missionset_micro_grasslandsb: 
+      missions: 
+        mission_micro_heistrecruits_demo: 
+          status: completed
+        mission_micro_heistrecruits_tech: 
+          status: completed
+    missionset_micro_grasslandse: 
+      missions: 
+        mission_micro_powercoreplinko: 
+          ui_flags: 1
+          status: completed
+          final: 
+            got_a_bad_prize_endstate: deactivated
+            toss_in_the_powercore_endstate: completed
+        micro_grasslands_faction01intro: 
+          status: completed
+    missionset_side_grasslandse: 
+      missions: 
+        grasslands_survivalists01: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 2
+          objectives: 
+            invisnear1stcrash: 
+              status: Completed_PostFinished
+            goto1stcrash: 
+              status: Completed_PostFinished
+            goto2ndcrash: 
+              status: Completed_PostFinished
+            gotocrashcompound: 
+              status: Active
+            takescoutsecho: 
+              status: Completed_PostFinished
+            takescoutsecho2: 
+              status: Completed_PostFinished
+            activatewarpdrive: 
+              status: WaitingOnMission
+            cleararea: 
+              status: WaitingOnMission
+            collectorder: 
+              status: WaitingOnMission
+            cranecontrols: 
+              status: WaitingOnMission
+            deliverorder: 
+              status: WaitingOnMission
+            energizeengine01: 
+              status: WaitingOnMission
+            energizeengine02: 
+              status: WaitingOnMission
+            findorder: 
+              status: WaitingOnMission
+            followscout: 
+              status: WaitingOnMission
+            freescout: 
+              status: WaitingOnMission
+            killcraneoperator: 
+              status: WaitingOnMission
+            killvoidboss: 
+              status: WaitingOnMission
+            meetoutbounders: 
+              status: WaitingOnMission
+            nearcrane: 
+              status: WaitingOnMission
+            reachconway: 
+              status: WaitingOnMission
+            returntointercom: 
+              status: WaitingOnMission
+            talktoscout: 
+              status: WaitingOnMission
+            useintercom: 
+              status: WaitingOnDependencies
+    missionset_side_mountainsa: 
+      missions: 
+        grasslands_side_rocketmonsters: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 13
+          final: 
+            bombsquaddead_final: deactivated
+            killjake_final1: deactivated
+            killjose_final2: completed
+            killjake_final2: completed
+            killjosey_final1: deactivated
+          objectives: 
+            killguns1: 
+              status: Completed_PostFinished
+            talk_to_the_injured: 
+              status: Completed_PostFinished
+            capturetediores: 
+              status: Deactivated_PostFinished
+            disablebarrier: 
+              status: Completed_PostFinished
+              updatecount: 2
+            enterbombsquad: 
+              status: Completed_PostFinished
+            gotothws: 
+              status: Completed_PostFinished
+            grabcatchtainers: 
+              status: Completed_PostFinished
+            killjake_pt2: 
+              status: Completed_PostFinished
+            killjosey_pt2: 
+              status: Deactivated_PostFinished
+            killthebombsquad: 
+              status: Deactivated_PostFinished
+            newobjective: 
+              status: Active
+            placethecatchtainer: 
+              status: Completed_PostFinished
+            reachammostorage: 
+              status: Completed_PostFinished
+            traptedioreswarm: 
+              status: Completed_PostFinished
+              updatecount: 5
+            _disablebarrier_sub0: 
+              status: Completed_PostFinished
+            _disablebarrier_sub1: 
+              status: Completed_PostFinished
+            _traptedioreswarm_sub0: 
+              status: Completed_PostFinished
+            _traptedioreswarm_sub1: 
+              status: Completed_PostFinished
+            _traptedioreswarm_sub2: 
+              status: Completed_PostFinished
+            _traptedioreswarm_sub3: 
+              status: Completed_PostFinished
+            _traptedioreswarm_sub4: 
+              status: Completed_PostFinished
+            damagejake: 
+              status: Completed_PostFinished
+            damagejoesy: 
+              status: Deactivated_PostFinished
+            killjakept1: 
+              status: Deactivated_PostFinished
+            killjoseypt1: 
+              status: Completed_PostFinished
+            bombsquaddead: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub0: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub1: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub2: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub3: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub4: 
+              status: Deactivated_PostFinished
+            _capturetediores_sub5: 
+              status: Deactivated_PostFinished
+            tinygunass: 
+              status: Completed_PostFinished
+            _newobjective_sub0: 
+              status: Active
+            _newobjective_sub1: 
+              status: Active
+            _newobjective_sub2: 
+              status: Active
+            defeatpew2: 
+              status: WaitingOnMission
+            entergim: 
+              status: WaitingOnMission
+            newobjective_0: 
+              status: WaitingOnMission
+            rebootgim: 
+              status: WaitingOnMission
+    missionset_micro_mountainsb: 
+      missions: 
+        micro_orderup: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 3
+          objectives: 
+            newobjective: 
+              status: Completed_PostFinished
+            follow_the_trail: 
+              status: Completed_PostFinished
+            kill_order: 
+              status: Completed_PostFinished
+            search_for_experiment_evidence: 
+              status: Active
+            talk_to_the_prisoner: 
+              status: Active
+            npctrigger: 
+              status: Active
+            npcwaypoint: 
+              status: dormant
+            activate_the_switches: 
+              status: WaitingOnMission
+            hack_the_console: 
+              status: WaitingOnMission
+            talk_to_the_prisoner_0: 
+              status: WaitingOnMission
+    missionset_micro_mountainsa: 
+      missions: 
+        micro_boltfuneralrites: 
+          ui_flags: 1
+          status: Active
+          cursorposition: 2
+          objectives: 
+            newobjective: 
+              status: Completed_PostFinished
+            head_to_mining_site: 
+              status: Completed_PostFinished
+            collect_the_bolts_of_the_fallen: 
+              status: Active
+              updatecount: 1
+            _collect_the_bolts_of_the_fallen_sub0: 
+              status: Completed_PostFinished
+            _collect_the_bolts_of_the_fallen_sub1: 
+              status: Active
+            _collect_the_bolts_of_the_fallen_sub2: 
+              status: Active
+            _collect_the_bolts_of_the_fallen_sub3: 
+              status: Active
+            _collect_the_bolts_of_the_fallen_sub4: 
+              status: Active
+            _collect_the_bolts_of_the_fallen_sub5: 
+              status: Active
+            _collect_the_bolts_of_the_fallen_sub6: 
+              status: Active
+            bolt1trigger: 
+              status: Completed_PostFinished
+            bolt1waypoint: 
+              status: Completed_PostFinished
+            bolt2trigger: 
+              status: Active
+            bolt2waypoint: 
+              status: dormant
+            bolt3trigger: 
+              status: Active
+            bolt3waypoint: 
+              status: dormant
+            bolt4trigger: 
+              status: Active
+            bolt4waypoint: 
+              status: dormant
+            bolt5trigger: 
+              status: Active
+            bolt5waypoint: 
+              status: dormant
+            bolt6trigger: 
+              status: Active
+            bolt6waypoint: 
+              status: dormant
+            bolt7trigger: 
+              status: Active
+            bolt7waypoint: 
+              status: dormant
+            deliver_bolts_to_auger_hq: 
+              status: WaitingOnMission
+            place_bolts: 
+              status: WaitingOnMission
+unlockables: 
+  unlockable_hoverdrives: 
+    entries: 
+    - unlockable_hoverdrives.jakobs_01
+    - unlockable_hoverdrives.Jakobs_02
+    - unlockable_hoverdrives.Order_01
+    - unlockable_hoverdrives.Borg_01
+    - unlockable_hoverdrives.jakobs_03
+    - unlockable_hoverdrives.Jakobs_05
+    - unlockable_hoverdrives.Daedalus_03
+    - unlockable_hoverdrives.Borg_02
+    - unlockable_hoverdrives.Jakobs_04
+    - unlockable_hoverdrives.Daedalus_02
+    - unlockable_hoverdrives.Daedalus_01
+    - unlockable_hoverdrives.Daedalus_04
+  character_progress: 
+    entries: 
+    - character_progress.seen_credits
+progression: 
+  graphs: 
+  - name: Progress_DarkSiren_ActionSkills
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Phase Avatar
+      is_activated: true
+  - name: Progress_DarkSiren_ActionSkill_Modifiers_PhaseAvatar
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Phase Reap
+      is_activated: true
+    - name: Vibe Check
+      is_activated: true
+  - name: Progress_DS_Trunk_Domination
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Grave Sustain
+      points_spent: 2
+  - name: Progress_DS_Trunk_Death
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Guns and Needles
+      points_spent: 1
+    - name: Draining Attunement
+      points_spent: 5
+    - name: Grave Sights
+      points_spent: 5
+    - name: Stimpack
+      points_spent: 5
+    - name: Infused Bullets
+      points_spent: 5
+    - name: Grave Power
+      points_spent: 3
+  - name: Progress_DS_Branch_Death_02
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Wombo Combo
+      points_spent: 5
+    - name: Extra
+      points_spent: 5
+  - name: Progress_DS_Branch_Death_03
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Grave Vitality
+      points_spent: 5
+    - name: Draining Essence
+      points_spent: 5
+    - name: Blood Is Power
+      points_spent: 3
+  - name: vaultpower_vaultreward_upgrades
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Vault Power Upgrade 1 - Increased Regen Speed
+      is_activated: true
+    - name: Vault Power Upgrade 2 - Reduced Regen Delay
+      is_activated: true
+    - name: Vault Power Upgrade 3 - 50% Cost Reduction per Move
+      is_activated: true
+  - name: ProgressGraph_Specializations
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: Survivor
+      points_spent: 37
+    - name: Artificer
+      points_spent: 20
+    - name: Enforcer
+      points_spent: 30
+    - name: Slayer
+      points_spent: 30
+    - name: Hunter
+      points_spent: 30
+    - name: Adventurer
+      points_spent: 30
+    - name: Wanderer
+      points_spent: 20
+  - name: ProgressGraph_Specializations_Skills
+    group_def_name: ProgressGroup_DarkSiren
+    nodes: 
+    - name: ST_1_Skill_3
+      is_activated: true
+      activation_level: 3
+    - name: ST_3_Skill_3
+      is_activated: true
+      activation_level: 2
+    - name: ST_6_Skill_1
+      is_activated: true
+      activation_level: 1
+    - name: ST_7_Skill_2
+      is_activated: true
+  - name: sdu_upgrades
+    group_def_name: Oak2_GlobalProgressGraph_Group
+    nodes: 
+    - name: Ammo_Pistol_01
+      points_spent: 5
+    - name: Ammo_Pistol_02
+      points_spent: 10
+    - name: Ammo_AR_01
+      points_spent: 5
+    - name: Ammo_AR_02
+      points_spent: 10
+    - name: Ammo_AR_03
+      points_spent: 20
+    - name: Ammo_SG_01
+      points_spent: 5
+    - name: Ammo_SG_02
+      points_spent: 10
+    - name: Ammo_SG_03
+      points_spent: 20
+    - name: Ammo_SG_04
+      points_spent: 30
+    - name: Ammo_SG_05
+      points_spent: 50
+    - name: Ammo_SG_06
+      points_spent: 80
+    - name: Ammo_SR_01
+      points_spent: 5
+    - name: Ammo_SR_02
+      points_spent: 10
+    - name: Ammo_SR_03
+      points_spent: 20
+    - name: Ammo_SR_04
+      points_spent: 30
+    - name: Ammo_SR_05
+      points_spent: 50
+    - name: Ammo_SR_06
+      points_spent: 80
+    - name: Ammo_SR_07
+      points_spent: 120
+    - name: Backpack_01
+      points_spent: 5
+    - name: Backpack_02
+      points_spent: 10
+    - name: Backpack_03
+      points_spent: 20
+    - name: Backpack_04
+      points_spent: 30
+    - name: Backpack_05
+      points_spent: 50
+    - name: Backpack_06
+      points_spent: 80
+    - name: Backpack_07
+      points_spent: 120
+    - name: Backpack_08
+      points_spent: 235
+    - name: Bank_01
+      points_spent: 5
+    - name: Bank_02
+      points_spent: 10
+    - name: Bank_03
+      points_spent: 20
+    - name: Bank_04
+      points_spent: 30
+    - name: Bank_05
+      points_spent: 50
+    - name: Bank_06
+      points_spent: 80
+    - name: Bank_07
+      points_spent: 120
+    - name: Lost_Loot_01
+      points_spent: 5
+  point_pools: 
+    characterprogresspoints: 49
+    specializationtokenpool: 197
+    echotokenprogresspoints: 1470
+  progress_state_data: 
+    characterprogresspoints: 
+      id: 1098BF3941949A1A28E65A926F0CB0B7
+      reset_count: 0
+    specializationtokenpool: 
+      id: 9A5DF5BB4468B3F6A9F09D8E91EAA65E
+      reset_count: 0
+onlinecharacterprefs: 
+  recentfriends: 
+  - shiftid: 'Shift:1735504341949452044'
+    platformid: 'STEAM:76561199048242038'
+    platformname: steam
+  partyleader: 
+    shiftid: 'Shift:1735504341949452044'
+    platformid: 'STEAM:76561199048242038'
+    platformname: steam
+pips: 
+  pips_list: !tags
+  - Character.inventory.rewards.Reward_HoverDrive_Vladof_02
+  - Character.Replay.Mission_Main_Beach
+  - Character.Replay.Mission_Main_Mountains2b
+  - Character.Replay.Mission_Main_PrisonPrologue
+  - Character.Replay.Mission_Main_Grasslands2
+  - Character.Replay.Mission_Main_City3
+  - Character.Replay.Mission_Main_Shatteredlands3
+  - Character.Replay.Mission_Main_Mountains3
+  - Character.Replay.Mission_Main_Grasslands3
+  - Character.Replay.Mission_Side_GrasslandsVault
+  - Character.Replay.Mission_Main_City1
+  - Character.Replay.Mission_Main_Elpis
+  - Character.Replay.Mission_Main_City2
+  - Character.Replay.Micro_UVH_BlackMarketTutorial
+  - Character.Replay.Micro_UVH_FirmwareTransferTutorial
+  - Character.Replay.Micro_UVH_TrueBoss
+  - Character.Replay.micro_uvh_trait
+  - Character.Replay.Mission_Main_Shatteredlands2
+  - Character.Replay.Mission_Main_Shatteredlands1
+  - Character.Replay.mission_main_shatteredlands1b
+  - Character.Replay.mission_main_city1_b
+  - Character.Replay.mission_main_cityepilogue
+  - Character.Replay.Mission_Main_Grasslands1
+  - Character.Replay.Mission_Main_Grasslands2b
+  - Character.Replay.Mission_Main_Mountains1
+  - Character.Replay.Mission_Main_Mountains2
+  - Character.Replay.Mission_Main_SearchForLilith
+  - Character.Replay.Mission_Side_WhatLurksBeneath
+  - Character.Replay.Mission_Side_OneGassyIssue
+  - Character.Replay.Mission_Side_Vault_Glide
+  - Character.Replay.Mission_Side_ResonatorVault
+  - Character.Replay.Micro_Shattered_EP_Mole
+  - Character.Replay.Micro_Shattered_EP_Agri
+  - Character.Replay.Mission_Side_ElectiFactionMission1
+  - Character.Replay.Mission_Side_Heist
+  - Character.Replay.Mission_Micro_HeistRecruits_Demo
+  - Character.Replay.Mission_Micro_HeistRecruits_Tech
+  - Character.vehiclecustomization.HoverDrive.Borg
+  - Character.vehiclecustomization.HoverDrive.Daedalus
+  - Character.vehiclecustomization.HoverDrive.Maliwan
+  - Character.vehiclecustomization.HoverDrive.order
+  - Character.vehiclecustomization.HoverDrive.Tediore
+  - Character.vehiclecustomization.HoverDrive.Torgue
+  - Character.vehiclecustomization.HoverDrive.Vladof
+  - Character.Replay.Mission_Side_PlanetaryEscape
+gbx_discovery_pc: 
+  pins_state: 
+  saveid: 5151
+  fodsaveversion: 2
+  foddatas: 
+  - levelname: World_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  - levelname: Fortress_Grasslands_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  - levelname: Vault_Mountains_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  - levelname: Vault_Grasslands_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  - levelname: Vault_ShatteredLands_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  - levelname: Fortress_Mountains_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: eJztmnk0lH3/x+9KpEW7MmRfyxIpSzODLFnLVmQYhCyVKEv2LVnKklHGOpJkrSzZBkMJKSrGFlIhUVI3ooV5Zur+dffLNYupq+c853j/OXPOvOb6Lp/l/bn++mtBC1rQgha0oAUtaEEL+t/XYgaGJf8tNsOqjRzcfHy8nGzrmP88nWkD99Yd8nClPYowGQlBdpY/S1+0jnc7TF3P2MzCwhxxQEdZRgTyJ9eAESIK1T5k4+jm5evn43HKwVxfRZp39R/DL9sipXrwiGvAudiE5JSkuOgQL0ekjrzQuj+EX8UlrWHmFBCdkpVfWlFZfut6elzoaRt9mNCaP4JfKyCrae4SmpBTVvew/Ul3V+v96oK0Cz52+rv5V/wJvBBU18olHFN4t+3Fm4mPn6bev+ppwmbG+tru38WxGHT8akGovq1XJKb4/tOxWcI3Tb3E47JiPCzUREE/Asy88np2PqiM0sbnHwj/6jW+Mv2c00Eo7zKQ+RBpHRsfVFbV4/4f8QTCq4e3EvxttaVYwcWzbFVBno7OrMIPf/l/eMLHvtqcC24IBQFwjyCHjIFjWBq2dYTws8basKln7PfvhICJXy6kYuGNLmx6OTuHTxhoyEN5IJWFV4LIXy+572jo1Zqeqbl4wruOqiuhx3SlN4HIZ5czcom58WAYAE88gg/yY08j4NzgFQSLeRTMvOJL2sYB+ZNdFZgAazXh5aDxGfmVLf1TKrs/AvIJL+5eCzuqLQ5eFmASVLUKvIx7OgPMH27MjTyhJ7UeRL6KVUAqrvcLMP9N041oZwPpjaDxl/LtsfBLxj6ZJse/Hu2sDyJ/ERcM4RF3q/UdMP9VY07ECV0Q1/8vNhnDk1F5ja8A8bPP72SEOmiLgViHrRXXtg+5Ut0DuAHT3ZUp/laqQiAWossE95h7xRU2zw3/RI213EJ7msK5waxB2In5J5wYgAEiwGx/fU6ks6EMG4h4Yv5VtfRGFz16PZf/Fl+OCbLVFAO1CN20XcPC/XxGzdwQ+KnnTna0K1Jbjh/E88civAfhcj6t9MHTOfzpJ9gMdKi7ta48P2gZeBGHrP6xs5iS5v65CfhLb3NNYVqU15H9MlyMIPFXiRB3P+5m4wugBDQ90vugPOOCp5WmJFglwOad+o7hxM2fALp+xDJ8sKXiaqQrQkkQnCJwCQ/c1ONSwUPA20/SzKvHpZhgh/0g1UDLhdWsAzGVT4Cqr38OQX/jjdjTpgp8oJyAtRI6DqEZtS/I4gmEic7K1DO2mqKg3EFWaQPnqLz7wNXfPxpsyIlw0pcGpQ1hkz3oiip4NEaJ//ZRQaybsTw7GPwtu01OXypqfU+JP9FeEu9pCuMCg8+tYOadUNbxgRJ/qrMs0dtMgXvRb2YzMDEv41U0900iW32Bx1/CsomTT1BIkF8R6ZNY3kX++hE13laC9kTAOH8LmGkNKzsn1xbubdJQJVU11T0whCe6GP83Jf7ow3yUq5Hc7+hCWSD8YtJyUBgUqq5vYm5lY22JMCN2X01kwx9J/XVZ5x11d/xqDbyIaQVEZJeSlr4xwhRhZH3C3TcwKNDP42Qopqih7zN5/Pv28pRAG/Vtq36JvpKVU2DrThV9pJ2Tm6eXh6v/+YtJqWmXk+Oikooa+4C7v6+aflafe8HNBMbD8At0Fg7hHVBl9X3mjl5nI2PR8ejYpMzCclwNDnsrN6++j8L1mx1oupUUaKcj+QvLz7hZWEZV18TyiL1HWFxabmFJaXFByd1Hnb19T5+0NlZ1Uoo+r1vL08KdjeF89LtQK7gklfUtj7v7BYfGXCnA3Xvc1tH2CP9s9MOX2Znpdy+fDJGnz4y04zKj3M33im2gG8/Cu0vT9Lh3WGzylWs5lU3dQ2MTk+Nv331vOCfJr/7f/S247Fgfay1pDrodiLUCcjqWriFxV/OxNXfr2ocohpqfNHK/7Fqsn72eHDfdDRDJWrXxiEjNr2nufDYwODoPOoEwUJcZ6W1vABOkexTBIgAzsPOKTi+93z0yCeBwUdZg3bUwBz2YMN0WLCO3nJ6dL+oa9mH/5HzhRL2ozQix09xGvwPMul3TyhuVVdUy9IkO/Ode3OUgm/m4T4uWLmNexvi9W2UWUES4Rl7DtY2QsXco631bSYK3uRLfUtrgjGs2c/EJCgvxc0PWMn39ZKOkjv0ZTFkLxfRCXoP38qJdDspx0ERfxsortgu2R1VNTRkuI86/ibhoDDwwE7eY6/f66Xp6wlg7NjXYXluCFvNl0Xo+KQVNQ4QFKaeaHtBS3MG/YQnLNnWbwJTyDorZnazGe2pzLribKvLTEHkZIaIwHYSts4df4Jkgf8+Tdqb7FMTYWXfonTifVddPF54wWJ8fH2CrI0VD48O0RVLVyNYtKDIuOTUtLQUdFXza3lhtB6e8sVtswaP5xZzvGmrIOud4EMZHPfQxcEipmzoFXMDkFGFxNdUVxbmXUUHOSA1puJlXfGk7mdaS+vNnkqxXGi7/Jom9yFOhibnYhpaup8/6ulvvVeQlhbmaq9NQ3JLV7LPb6WdtNbZRdx5YhPeYnAzDFN5tHxibIubUj+8GO+qLUsNdTJV/gT/ZiU32O6wiyEQNv3iLrMGx4OSixqf/epjv++4XY0IcDYnNRWkHPZGXQBhuyo91N4FyUa36V2/be9gn7ua9Zz9ypp43FqB9rQ65Xyx8/JYu/suGbFLVS73rhMgYOJ279rODMdlzOzPC+YBTRE7DAF18kvN90mAnVT4jvxLSC8C+e/P4Vry3hW1QakUnXRfgW9crR7XrZRHVsA1Ow82xLz/1VqeHOyHcUTfuA3vLVDTxteuCUu261kvqOp7Pbng55wdePSyK97E8GpKOAx6ujFNOyR86ShO8TOFUu242mQOnLtxofjPnBz4+vZ0RdszubHpNH1D+Ge2i0HQQNdleGk/iUzv/nFAT0vwAoIYfabqJcj12Lqt+7toQt7cL6NMfNNVZnuiNVKBmfTMLqVj6JpZ1AhTR4+3EFTwdkdsI5O6M4Sl6HqT1L0vwNoNT6/rXiGs7hFy93QcwP/rYXZEScykZmP95rt378/PT5DpslNZ3iswFHJ986a0qvlGIvdMyCPT7g1SKkm/7T9X1YZM56ILKfwQU4z73dOGbHnX1jQI218NUqvGxx4UX3Y3lqRVfEDkjt4uFLUCbOf1p+u+R0Slyk0UKLT9JIw+uRzkb7KRWfXDIH3KnZqABaohKVPw6edWRWEuFv4V4/dDFbfMPsc8pF8XjHdiUAGs1EWq2N8lAjCvGU44lQBropVQXzA40Xke5mcCoTt4hskauxBpv/jm2v5lC30+yHVKDHfZRf/eE9ev9u0clmM3VTF8NHmDi9U2zr9urM6PcEEoCVFuv1WJadqT0N5+2nqTpLiwOPwS8BeMDrbgcku1Aw9SFiZT+yY0vKWi8rTirsrl3ZOIzsWD88YuZiVdd98ozY/3s9eV4qBZ/xAOwy8DxXHYDpc0EEjE5xaQX3W5u7+nrG/jhD0w+63hQdR0T5WNvCBekZeSwRkLnWHgWQP6nqC99dzLCwuMzbpZVVVc3P/+/8DHztrex/OaV2GBXa304bbYDi6imfQjlCQqA3uFLEn1P+IShEjFpacX17f2jE1NT46+f42sLMKgQTweElpwgbbYDs9DXCVL3vAyGLy/qc6NPHbQ87uYTEHQuOQ9b97CtsxPfXFuaHR/idtRcV1GSm0bPZwmPApJY5c+vyxp+XJocaKulut8Yedj6ZFAMJiu/pLys+GZmUpT/CdP9yjsFN9Fw9L6Jg9hlovKbyV5mAL1pq8qIOHUILiwlr6iy19jOLfA8Cp2YiI4J93c5ckBFSggyj3nvRind4+HXap+ReYMFQKMd1dkor8MaEhs2cvAKiMN1TGwcXT29vT1cjlsZa0G3sc1r1rlSRM3KL7GkZW4FCqwPQ201uRd97XRluZYSt49pA78UXF3PyBRphji4fy9UgodayvtJizl3G52MyLz9hCabY/Zt94OK7EsBDgZQgX8cfWZWnm075GAKClBZKRGu9fOec64T17D2jbtR30u9CPg41o+/k592we/oAQWhf5+TgWUjOyc3Nydkw0o6fF4GLjmDY2cS8+s6h6lkgaHulvrybHToaVtDha0/20qL6Z5vrRZWOuR0NiEP1/xk4DWZF4lIetNWeSsnJdrvOHIfVJh+Q32uWMVVTU4ExqYXVNU96HpD5iJ8HmmvzkJHBrnaGCpL883zkFHWYjYJFSMHz7BLqVnXa1qev/2htP00Mvbp284/f4zLuejrbGuitVsE8ptf6GNgE1XQtTjuEXTuUmbJXfzL7+dg4kVza0//y5f9PS11JRmxfg6GmvDtPL//fZpFGwR3qeiZHTnuE5GUjW3qGR7/NDPz8f1Q172S4qra+vraquLs5AgvO0O4GO9GmkPrfLSSXWSngrq+1Sn/6LTCmiZiXn/ajW+supESfzkjKysjFR0ZcOqwLkx4/vebVq3azLtVTsPYxj0UffVmaWV1dUVxXtrFYK+g0PDwkEAv5yPGGrICoL7NvZSFSxyqg3T0Do1JwFy+nIKOPutxFGljf/SovbWZoSZMnPPXhpg0/IP1vNIqBhbHXL39gwL9PU/ZI3WV1LR0dLTUFGXEeNb/ygyTRjFDRGRV9hsR8zrJCNdW2ikoLCouLirMC1lD4xzhV8XCISQpp6CsqqoMl5UQYFuxnGX16lXL/8Cjf9eKDew8AkKC/NyQdeC9vP8f9c2NJA==
+  - levelname: Fortress_Shatteredlands_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: eJy9W4kjlHsXdtNeFKVSZEnIUiRLdtmXSEJkbVAoS/YlW7KEZF8bsitL0VhGtiyVrKFRiFCXG1rpoyvfO7n1ybxj3Jn5fc8f8D7z/ub8znnOc85LQUEyVjFL6DlHFjwZnptfjM8vqtMDrdUPbyedYXls4lRA+CLRmE/zv2O0uTDK+bQYI2h+mkPHrYOz64eW0M9/wZQne5nI7l8PmH/HES378ILmv5by//2qNiPAUpV3C2B+emEdx6h77e+X8s//+eROmK2mAOgA2Ct+xi0O1fkRh3+i7W6kg7bQLrD0lCzSRpeT0D1fcfg/dBRHO+mK0IPlX80qY+J188HLGRz+9x1FUU46woD51+w7BvFXvPgPDv+7lsIbl7QEd4DlX88uj/C7Vf3qbxz+8VYsvwjTWqD8dAcVzK+k1Q58x+GfhOLPA6HCB/QAqDikT9tfS4N9/66qrOuO+tJsG8DRr2IU1rS+koxqGfmGwz8/1lGW4m95nJ8OHP9WbsWznjEFjwZxww/KgMNPCiKd9SSYKYHxM4icsgvJqnmBm32w+IRBI33NFA5sAkW/gV3WxDMB1Y6T/P/BUEN28AV1PhpQ/DQH1awCM2r7cZPPAv5qLrhhDzAF7BSEal9+0yge+n9SILgUvOfoaeeY4g7c2vczADrvx7roie4Bxc8I1b740u4v+Pg/d5fEuemD00BQ7XWPL32On7+rJM5VX4wBFD+DmJ5rLKpzqfRb/P9HO+se3Q2Kn15Y2zHybus7fPzY+AdZArfxa1wMyWkYwi0+CxhpzLkG3X9aUPybuRTNIO39HD79zc8PPkz3t1ACl/8ood7DKSLvyZ/L8StybgTFT0HHr2YZkFE7MAdL/62/OtUPIc8OrAVYs2W/rKl3MhoDfwOhFiTpsrEM62ow7OvoWHgExfWcowqfwv8B71rvQS2YKJj08wctK5+E8kl9E+vAtKoeuAicHajLvnbxxGEg+mMtPbe4qp65nauXr190fuMrmAgYa0clep1VOLAZAP16Rn45HQsnv7DY5NRbqSlV/bj6axJTnRliryO69w/y029hEVAysPW5gbxdjK6uqSqv7ofRny2F0R6mijxkUx+Ua9auXniX7ZyiqsaOQYl3yhs7evpf9WPaYAJwovVuxKVTwoyryMG9mnoHIwsb2z6m3ds2UtBxS2uZO11LKW7oGpqc/nvu29T4B1z+ybZ7kQ6nyNJ/QjeN+4iY9DFZGUkRPg4GLhkda6/wFFTTq/c/Mz9M+H14VhzjZiDFQvLtX08D3TSlk3pGpmdNDHTU5UQktS/4xeaim15Pw9y6X5h+WZnqZ65Iavan3sN+CHvTbF08fXy83R2tTbROWPrG59d2jkwtRz8/PwypX+vjh0iKv017uISPqWFvWmhMEjLlZnxEkKeNqUd0Xl3POL6q+xNjT/Ov25FmgNCyCcprGVtegm5abnF5ZdWD0sKM+GDXkMxqzCQBduwFKIwgTX3QHZDQMLbxCAxPuF3e2I7p7XvZ1VxbnB6RgGobI0j/TwN+hHj+7VzSp867Bcel55fUdw1NTM1++8+nsb6WB7lZD1/hazkWYbQpL8xWk3gHkoZTSsfaJyqjuKaps//XTfv6Z1dNYQu+jmsxXtdnBVmpHdxKJP3GfeJaVr5xdypb+0Y/zC567rvuyu7PhOk/YyqQPgh5otXPHkH1c96xeQ+fjy5trkfb+lZw/G+aCqOc9SWYiMy/1Fzyxm6Rt2t7JnCePDvwegWv311xK8BKnejqv0dYyyY4vbJ7HObZ48OE+cdb70a6GMiwE3n8UGtv7BlX3AKrrKZx3GZcvHmUG2qjcZjY8kNzCNva1/Th+poQ5uDslt/xtbfqlr+FMjcVkfy7hE5dupH/FG9rTwhjrUWx7obS+9YQyc8oru8KayuvDF96qjOCbU4KEW09MEsZeSaV9yxbYfFjbqSpMNrdRP4Asce/lu2YiVdyxUvCfzQsxp6Vp161OiFEtPOx8YCihX8avsaKAGZHu6qyrzudkWEnWnpT8ahYBmY1rOCe42BmcrCtMifSA6HKv5NYegpqHlWroOzGkX/L/fGvod6OBlRGxOVzJ0SY1xHNT8Wtcj4wE3eqRQCzvc31VajcpBA3C03x/cQGH4QNnApmV25Vw7Q1BPgrs1Ljw3zsTdXF2IktvFisZZM19UE++LfxP92DTvJztzPTVRTaRwo9xXoO7PvX/Nv4f99xP9bV8JSSGC8DabIbOn9z6P4NEtK4SwBJ3nB7LWEeZloSPfd12LFOKlxbuSxe12X+kFwk9zyr98kYeyWjewi0GEsw1fNDcnGQYeLCKKbnElPUBqc+8GO0+W60C/GSazF2HNG0CcmpH5glzPoLX15UpQdd0BAgh99JxaWI8E4qwTvagMHs0JPCGDcjWQ5y+I2rmMR07EOzqjEwnT08ZkZaS5FXrU8IksdupuVVOgv1mY+GVngFPg62lKeHOpJS9H4DJaOwpqXfzRVJkLmpieHnj1Bp111Nlck276RilzP1SansIxyB7wZ62hor8pKvuZxVE9xLrOJbiq0H1SwDMx8OEDr/mdHuGnRRLjLC75KxmjAL2czmnYJadtfz8A+3Fk5+enygrTI3OTrUz/n8acUjzOQzG/dCCjj2fgeMz/B9bmZmFmrFh4eGBl601aEyIr1cbMz1j0seZCDfrBnKwJACRb+AaUDGBnp/WBH1dXW1FUXZiSHu5/Q0lST5920n46R3Pbscwhe+Ao0+efCgsqKkMCszM+1mTIi3nYmGuAA3Cx1ZfX5qHpXzeEYLI43ZSCTWigoI8Pd2tUHoKAix7aAms8tPy69xMfT2Y7j+c+xpXriPl7uj9blz5qb6moqiPCSqDTjQCZy0Cy9ohputvX92P8YFa0UqKyvKih/h2ktDFo93Cf+Rk/Y3ClrgCvAUpizRw1BShI+Li5ONaScVAHZIABzVcYi82wZn8319gU66bCTFsm3Tpo1rAbj7WGzkkDP1SizpgputTmPKEz0NJZkBUf8Adq0uCMq+cA3Ax05UnKu+ONDVvp1Y/6HgKazNOdZcEOGgDXazikEU0n/3n8Gpj5lXtZlB1sfBjXWxWGa0P9GOSrhsKscBbqyK5Zc4455Q+hxOf799fCfMTvsosK2CH8C/WvC1tyrt6jkVHpL6O4JYWC15BuM/jbZgnS0ZNqB7bX8wSxp4JJTC+MzfBx+mB18kwdlaEbDV3xt2rXF+uCEr0FKFhx7QVHsB6/Zjqz/cWHV+pCEryFJXjm83yB+wnl3ezO9WDdxY+fXDjGg/2zMKh4h3lwgDev+zvrBj5e8DzVX5SQH2+rJcwPbKsP6HPD7/Y3q0p7Eo+aqNthgL8f4WIWzhVbUMzKiFO3+o/vQ/vpfgY6HKB26zcbuApm1YXhOexZbPfXW3bzjpS7KSq9fBwS4hbaz6wJ29LGCyC430s1DmBZYD6UV0naKLO/A139+HH90Osz8lDHCzS8cpqgj/Zt/kM1S8h6E0K4jdDix2CWtjt+rxDnln+qpSr5ipibCS4LGugB/v+2OzcJgrQl2EFYwKgOTXcvGHXa4pS7/uhjguxAgkDdMTev/Z4VZ0RrirqdIhIEmAUVwf/quG//2AN+3ojFAHPan9IPa7maUMCY2fvr1tK0X6W6ofBrHeyCKF/aoC5quCxScw9LggyuWMFIgsyCxp6JFYhlne/v2EeZByxUKZh5r8/JD8dImFl/+LMAJlQVtNAQAR+GOzGm/9+YmJ9qJo59NHAew3bz2oahmQVt27vPn45XlpgruBBBP5+dftlzFyj73X/HZZ/q896CRPIylmAAYAvZDmxcC0ik68u8VYTPeUJ3kaSoFoxKk4ZQ1dbuRUd48t479+6iqJdzsjvpf89NABCKiZX47OrWwfnFzIAjBS/F3L3UhHHREgKmADq+jJ816RmSUNHb2v37wZGuzD/cRusD772kUN/m0g+Cm2sEtonXMPTcq9X1nX2Fj/sBrnE8eJzrJkHwSYBVMItBziGqaXfMLiUjJzcjLT8x8P/R4KU311udcddMXIMW6CBQ2bkKKumZ27b0BwcKA/srTt7eIYmBp8UpTgba5yEMzxY7GZkVdcScsAcd7K6rxDaEZF+/CvgjA32d+EQgZCXQgzMBFOQUFJy8wjJCWvrKamYuoanln2tHf08+z379++jL/uqi9CBjuckeUC60Os3kLPwsHNyyt03MwtLPVedXN33+BgP6a1oex2QqCDkRIf4O8rIVBu2ExNzSqiftYpIDajsKyqtraq/F7OzXAfWwMlAQaAp78YVKzCKgYXPAIjE1PS0lOTokJ8HM215fgZwLWgS7CZif+YprG1o6evv7/fZeeLZqdVxbjp/09vj8XaXZxCsuq6Rghzc4Tx6ROK4odYABoAcKDazc5/VFpOQVFeWvQwF9M2sF92wmHjtj0s7Jyc7KwMdJvBfVW4LCjXbdiwjlw9z38Bh8AakA==
+  - levelname: UpperCity_P
+    foddimensionx: 128
+    foddimensiony: 128
+    compressiontype: Zlib
+    foddata: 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
+  mapviewsavedata: 
+    hiddenfilters: 
+  metrics: 
+    lastworld: Vault_Grasslands_P
+    lastregion: Grasslands_Vault
+    hasseenworldlist: 
+    - World_P
+    - Fortress_Grasslands_P
+    - Vault_Mountains_P
+    - Vault_Grasslands_P
+    - Vault_ShatteredLands_P
+    - Fortress_Mountains_P
+    - Fortress_Shatteredlands_P
+    - UpperCity_P
+    hasseenregionlist: 
+    - grasslands_RegionA
+    - grasslands_RegionC
+    - shatteredlands_RegionA
+    - shatteredlands_RegionB
+    - grasslands_RegionB
+    - grasslands_RegionD
+    - grasslands_RegionE
+    - mountains_RegionA
+    - shatteredlands_RegionD
+    - shatteredlands_RegionC
+    - mountains_RegionB
+    - shatteredlands_RegionE
+    - KairosGeneric
+    - mountains_RegionC
+    - mountains_RegionE
+    - mountains_RegionD
+    - city_RegionC
+    - city_RegionA
+    - city_RegionB
+    - Grasslands_Fortress
+    - mountains_Vault
+    - Grasslands_Vault
+    - shatteredlands_Vault
+    - Mountains_Fortress
+    - shatteredlands_Fortress
+    - city_Upper
+gbx_discovery_pg: 
+  dlblob: 'DLMD_World_P_PoAActor_UAID_047C1619B44AA00302_1687647825:2:DLMD_World_P_CarryableObjectContainer_UAID_08BFB89AE7C85D2802_1684482113:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_047C1619B44AA00302_1861225831:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EF290002_1402034712:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EF2B0002_1667303070:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EF2D0002_1947412430:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EF54FE01_1960602211:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EFAD0F02_1616494078:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_089204DCF7EFC61D02_2081124994:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_08BFB89AE7C8082402_2027277924:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_08BFB89AE7C87C2302_1968194374:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_244BFE96422DF40F02_1726095288:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_5811224CB628B30F02_1893911891:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_5811224CB628B30F02_1955619892:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_D843AE5FAC6A091E02_1526421768:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_D843AE5FAC6ABC2302_1462881555:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_E04F43E63017481F02_1231511914:2:DLMD_World_P_IO_LostCapsule_DecryptStation_UAID_E04F43E6DF41E21A02_1097913731:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001256002_1337117384:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001882102_2079195280:1:DLMD_World_P_IO_PointOfInterest_UAID_025041000001296002_1621731092:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001912102_1109609876:2:DLMD_World_P_PoAActor_UAID_0050568BFC4DB31302_1570162105:1:DLMD_World_P_PoAActor_UAID_02504100000187D401_1882517809:2:DLMD_World_P_Lootable_GoldenChest_UAID_7C10C93FFF14E54702_1301926795:2:DLMD_World_P_IO_EchoLog_General_UAID_04922658D4A7133F02_1708134406:2:DLMD_World_P_IO_EchoLog_General_UAID_04922658D4A7153F02_1825666759:2:DLMD_World_P_IO_EchoLog_General_MissionDriven_UAID_047C1619B44AC56902_1828382048:2:DLMD_World_P_IO_EchoLog_General_MissionDriven_UAID_047C1619B44AC56902_1878303049:2:DLMD_World_P_IO_VaultSymbol_UAID_04922658D4A7A75602_1713283703:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1139404548:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1862208093:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000013C2202_1958193976:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001266002_1228412562:1:DLMD_World_P_OakInteractiveObject_UAID_E04F43E60D83840102_1427834786:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_2CF05D8C2CE92C3802_1813796376:2:DLMD_World_P_PoAActor_UAID_D85ED3466C0338EF01_1641636403:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012B6002_1091113450:1:DLMD_World_P_PoAActor_UAID_04922658D4A75EE201_1362582382:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012B6002_2021367452:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001922102_1085595058:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000018E2102_1729712338:2:DLMD_World_P_IO_PropagandaSpeaker_Order_UAID_089204DCF632F83002_1992158832:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012A6002_1881346272:1:DLMD_World_P_IO_PointOfInterest_UAID_025041000001912102_1516002879:2:DLMD_World_P_IO_BossReplay_UAID_74563CB78D1F8D0002_1977063315:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012C6002_1288736630:2:DLMD_World_P_PoAActor_UAID_04922658D4A799D801_1325231183:2:DLMD_World_P_PoAActor_UAID_04922658D4A72CD401_1798204775:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001286002_2012206912:1:DLMD_World_P_PoAActor_UAID_04922658D4A791C201_1271147543:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000018F2102_1560760518:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001C90202_2071035984:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001CC0202_1504574514:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000018E2102_1179125336:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001392202_1921861438:2:DLMD_World_P_PoAActor_UAID_14F6D87D570787D401_1419323791:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001392202_1240356436:2:DLMD_World_P_LevelTravelStationObject_UAID_64D69A64CE76297D01_1630823376:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012E6002_1449116988:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012D6002_2119128810:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012D6002_1725912808:2:DLMD_World_P_IO_SurvivalistCache_UAID_08BFB89AE7C85E2402_1561455068:2:DLMD_World_P_PoAActor_UAID_14F6D87D570760E101_1189134792:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012E6002_1672106990:2:DLMD_World_P_PoAActor_UAID_581122B4C214252202_1522288912:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000013B2202_1615822794:2:DLMD_World_P_PoAActor_UAID_907841CAD86511F801_1501116063:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001382202_1709058258:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001CC0202_1892900516:2:DLMD_World_P_PoAActor_UAID_907841CAD86510F801_1917494885:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_089204DCF7EF52FE01_2058073849:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000013A2202_2064516616:2:DLMD_World_P_PoAActor_UAID_14F6D87D57071BD501_1530198843:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000012F6002_1434149168:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001372202_2062706080:2:DLMD_World_P_PoAActor_UAID_907841CAD86512F801_1607060252:2:DLMD_World_P_IO_Vault_Door_LevelTravel_UAID_025041000001180702_1850596112:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1433111978:2:DLMD_World_P_IO_EchoLog_General_MissionDriven_UAID_047C1619B44AD36902_1282556517:2:DLMD_World_P_IO_EchoLog_General_MissionDriven_UAID_047C1619B44AD36902_1289154518:2:DLMD_World_P_IO_SurvivalistCache_UAID_08BFB89AE7C85E2402_1539083067:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000018F2102_2070757520:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1183570552:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1437885730:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1208432554:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1740256083:2:DLMD_World_P_PoAActor_UAID_089204DCF7EFDED901_1881139395:2:DLMD_World_P_IO_BossReplay_UAID_94F6D6F414DEAB3A02_1902783844:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1743424084:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1746413085:2:DLMD_World_P_PoAActor_UAID_089204DCF7EF92FA01_2135167885:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1749107086:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1167549551:2:DLMD_World_P_IO_PropagandaSpeaker_UAID_089204DCF7EF061E02_1495641245:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001356302_1926635371:1:DLMD_World_P_PoAActor_UAID_089204DCF7EFE7CD01_1497324333:2:DLMD_World_P_PoAActor_UAID_025041000001EF1B02_1282385074:2:DLMD_World_P_PoAActor_UAID_089204DCF7EFD0FA01_1541512767:2:DLMD_World_P_IO_Switch_Evocarium_UAID_089204DCF7EF9E0F02_1246238312:1:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1755036088:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1763420091:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1766700092:2:DLMD_World_P_PoAActor_UAID_089204DCF7EFF40F02_1177657411:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1751567087:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1757768089:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001396302_1760355090:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1403081726:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1559638738:2:DLMD_World_P_PoAActor_UAID_089204DCF7EF120E02_2035944540:2:DLMD_World_P_IO_PropagandaSpeaker_Ripper_UAID_D843AE5FAC6A483102_1585563086:2:DLMD_World_P_IO_Switch_Evocarium_UAID_E04F43E6DB39273302_1118552218:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF64002_1371482384:2:DLMD_World_P_PoAActor_UAID_025041000001410B02_1895474561:1:DLMD_World_P_IO_VaultSymbol_UAID_089204DCF7EFA80F02_1108687189:2:DLMD_World_P_OakInteractiveObject_UAID_E04F43E60D77881B02_1565726943:2:DLMD_World_P_IO_EchoLog_VH_UAID_D843AE5FAC6AC44F02_1252597418:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_D843AE5FAC6A515202_1924449344:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001D20202_1437280568:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1155328549:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1444847731:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001356302_1572831370:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1410213727:2:DLMD_World_P_PoAActor_UAID_D85ED3466C0336EF01_1395506047:1:DLMD_World_P_IO_PointOfInterest_UAID_025041000001356302_1337662369:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_1716956170:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_1858595172:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_1948535174:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_089204DCF7EF2B0002_1918447072:2:DLMD_World_P_IO_Vault_Door_LevelTravel_UAID_025041000001190702_1978629292:2:DLMD_World_P_IO_ElectiSafe_UAID_D843AE5FAC6A163302_1924179233:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_2103696565:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_1321554558:2:DLMD_World_P_IO_VaultSymbol_UAID_D843AE5FAC6A091E02_1225906766:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_1333730560:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1505284736:2:DLMD_World_P_PoAActor_UAID_34CFF6FF1DA56FD601_1995548687:1:DLMD_World_P_IO_EchoLog_VH_UAID_D843AE5FAC6AC44F02_1296455426:2:DLMD_World_P_IO_PropagandaSpeaker_UAID_D843AE5FAC6AFA1E02_1434224185:2:DLMD_World_P_PoAActor_UAID_0050568BFC4D67FF01_1298388568:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_2093134562:2:DLMD_World_P_IO_ElectiSafe_UAID_D843AE5FAC6A081E02_1170401585:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_1324759559:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_2099496564:2:DLMD_World_P_PoAActor_UAID_D843AE5FAC6A141D02_1110247641:2:DLMD_World_P_IO_ElectiSafe_UAID_CC96E51A1C62CD3702_2003623656:2:DLMD_World_P_PoAActor_UAID_089204DCF485770E02_1192963223:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_2096353563:2:DLMD_World_P_PoAActor_UAID_0250410000015FED01_1875042151:2:DLMD_World_P_FastTravelStationObject_UAID_64D69A64CE76087A01_1202798410:2:DLMD_World_P_IO_VendingMachine_Health_UAID_7C10C93FFF14E44702_1077965602:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_7C10C93FFF14E34702_2135522424:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_7C10C93FFF14EE4702_1454711399:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF54002_1674283205:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF54002_1819825206:2:DLMD_World_P_IO_ElectiSafe_UAID_D843AE5FAC6A345802_1359014577:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF44002_1260080026:2:DLMD_World_P_Lootable_GoldenChest_UAID_7C10C93FFF14F34702_1488387240:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1112196718:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF54002_1201981204:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001346302_1269516192:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001366302_1165071550:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_1337161561:1:DLMD_World_P_PoAActor_UAID_025041000001550E02_1949761240:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001476302_2106707566:2:DLMD_World_P_LevelTravelStationObject_UAID_64D69A64CE76297D01_2045164380:2:DLMD_World_P_PoAActor_UAID_02504100000113ED01_1588318775:2:DLMD_World_P_IO_EchoLog_VH_UAID_CC96E5191F74BC2E02_1743265262:2:DLMD_World_P_PoAActor_UAID_CC96E5191F7479DB01_1312155739:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_1744292359:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_1836837361:2:DLMD_World_P_PoAActor_UAID_CC96E5191F74D2D401_1997150008:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_2057543176:2:DLMD_World_P_IO_VaultSymbol_UAID_CC96E5191F74BB0E02_1256148191:2:DLMD_World_P_PoAActor_UAID_CC96E5191F748CFA01_1356293799:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_1470939354:2:DLMD_World_P_PoAActor_UAID_CC96E5191F74B8E601_1603838428:2:DLMD_World_P_IO_Switch_Evocarium_UAID_CC96E5191F749A1602_1709825846:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_1910339363:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001206002_1763529551:2:DLMD_World_P_LevelTravelStationObject_UAID_64D69A64CE76297D01_1924121378:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001206002_1560182547:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001206002_1142805543:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001206002_1289498545:2:DLMD_World_P_PoAActor_UAID_CC96E5191F743DD401_1223726776:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F74C32E02_1902738508:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_1645483356:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001CF0202_1189685050:2:DLMD_World_P_IO_VaultSymbol_UAID_5811224CB6289F5602_1321149312:2:DLMD_World_P_IO_Vault_Door_LevelTravel_UAID_025041000001190702_1537859290:2:DLMD_World_P_PoAActor_UAID_5811224CB62827D501_1937969200:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_1580590168:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_5811224CB628B30F02_1559707889:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011E6002_1098058166:2:DLMD_World_P_IO_EchoLog_General_UAID_5811224CB628703902_1748350411:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_2076672988:2:DLMD_World_P_PoAActor_UAID_025041000001330B02_1191238087:2:DLMD_World_P_PoAActor_UAID_581122B4C214E22102_2008372158:2:DLMD_World_P_PoAActor_UAID_025041000001390B02_1493163148:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1734843982:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_5811224CB628BB3902_1619031688:2:DLMD_World_P_IO_PropagandaSpeaker_Order_UAID_CC96E5191F74053502_1408694359:2:DLMD_World_P_PoAActor_UAID_B04F130572E120DB01_1153963055:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1291078976:2:DLMD_World_P_PoAActor_UAID_D843AE5FAC6A37FF01_2129200119:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F749C3702_1517837244:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1851200984:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1623248980:2:DLMD_World_P_PoAActor_UAID_5811224CB62835D501_1890737431:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011D6002_1939848986:2:DLMD_World_P_PoAActor_UAID_025041000001181202_1219939729:2:DLMD_World_P_Lootable_GoldenChest_UAID_7C10C93FFF14EB4702_1782367869:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000011F6002_2100561365:2:DLMD_World_P_IO_PropagandaSpeaker_Order_UAID_CC96E5191F74F44002_1943759025:2:DLMD_World_P_PoAActor_UAID_CC96E5191F7415DB01_1237205122:2:DLMD_World_P_PoAActor_UAID_D85ED3466C037F1802_2016645195:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001CE0202_1949568872:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F749C3702_1282640242:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F749B3702_1887937064:2:DLMD_World_P_IO_EchoLog_General_UAID_5811224CB6286B3902_1180038521:2:DLMD_World_P_IO_EchoLog_General_UAID_5811224CB6286B3902_1679632522:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001D43202_1341781607:2:DLMD_World_P_PoAActor_UAID_D85ED3466C033D0502_2021434511:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_94F6D6F414DE0B3F02_1580720969:2:DLMD_World_P_IO_VendingMachine_Health_UAID_94F6D6F414DE0B3F02_1576604967:2:DLMD_World_P_IO_BossReplay_UAID_B04F130574AA250102_1374902068:2:DLMD_World_P_OakVendingMachine_UAID_00BE43B81D1F1A5002_1147201556:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_00BE43B81D1F195002_1816090377:2:DLMD_World_P_OakVendingMachine_UAID_00BE43B81D1F1A5002_1147186555:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_00BE43B81D1F195002_1816104378:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000013B2202_1976190796:1:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_2CF05D8C2CE9C93902_1950598068:2:DLMD_World_P_IO_VendingMachine_Health_UAID_2CF05D8C2CE9C93902_1958980070:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFC530E02_1998308892:2:DLMD_World_P_PoAActor_UAID_244BFE96422D75DF01_1582716244:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_1986755689:2:DLMD_World_P_Lootable_GoldenChest_UAID_244BFE96422D564B02_1290402850:2:DLMD_World_P_IO_EchoLog_General_UAID_244BFE96422DD43102_1803567557:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_1996599690:1:DLMD_World_P_IO_PropagandaSpeaker_UAID_244BFE96422D5F0E02_1101318062:2:DLMD_World_P_IO_VaultSymbol_UAID_244BFE96422D9EED01_2058210303:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2008795691:2:DLMD_World_P_PoAActor_UAID_244BFE96422D31D401_2101065829:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_244BFE96422DF40F02_1688761286:2:DLMD_World_P_IO_EchoLog_General_UAID_244BFE96422DD43102_1798428555:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2027094693:2:DLMD_World_P_IO_EchoLog_General_UAID_244BFE96422DD43102_1808783559:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001836302_1093828112:2:DLMD_World_P_IO_BossReplay_UAID_94F6D6F414DED05E02_1619776369:2:DLMD_World_P_IO_ElectiSafe_UAID_D843AE1008417A2302_1482477948:2:DLMD_World_P_IO_VaultSymbol_UAID_D843AE100841C31902_1721912222:2:DLMD_World_P_IO_PointOfInterest_UAID_025041000001846302_1122558289:2:DLMD_World_P_IO_Switch_Evocarium_UAID_D843AE100841792302_1123948764:2:DLMD_World_P_PoAActor_UAID_244BFE96422DC5FC01_1346905034:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017E6302_1785046230:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017E6302_1788394231:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E630174D3502_1923136488:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E630174C3502_1410363310:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E63017533502_1664668812:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017E6302_1781740229:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017E6302_1743938227:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017E6302_1778673228:2:DLMD_World_P_PoAActor_UAID_244BFE96422D67FC01_1828107959:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E6DF41023502_1156876314:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E6DF41924202_1640837066:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2053789696:2:DLMD_World_P_IO_VaultSymbol_UAID_E04F43E6DF41B31A02_1291019460:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2045889695:1:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2035295694:2:DLMD_World_P_PoAActor_UAID_244BFE96422DA2F901_1897336641:1:DLMD_World_P_IO_EchoLog_VH_UAID_E04F43E6DF41DA4202_1962519584:2:DLMD_World_P_IO_PointOfInterest_UAID_0250410000017B6302_2061469697:2:DLMD_World_P_LevelTravelStation_UAID_E04F43E6DB331B8E01_1561982867:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_E04F43E6DF41E11A02_2036003553:2:DLMD_World_P_IO_EchoLog_VH_UAID_E04F43E6DF41DB4202_1273349762:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E630174B3502_1844855132:2:DLMD_World_P_IO_EchoLog_General_UAID_E04F43E630174C3502_1136474309:2:DLMD_World_P_IO_EchoLog_VH_UAID_D843AE100841DE4202_1664039266:2:DLMD_World_P_IO_EchoLog_General_UAID_14F6D87D5707004002_1866034083:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_14F6D87D5707271202_1576763525:2:DLMD_World_P_IO_VendingMachine_Health_UAID_14F6D87D5707271202_1542651523:2:DLMD_World_P_IO_EchoLog_General_UAID_14F6D87D5707004002_1288156081:2:DLMD_World_P_IO_VendingMachine_Health_UAID_94F6D6F414DE161202_1306291379:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_907841CAD865C71202_1445076566:2:DLMD_World_P_IO_BossReplay_UAID_94F6D6F414DE161202_2111909384:2:DLMD_World_P_IO_PropagandaSpeaker_UAID_08BFB89AE7C80A2002_1958909122:2:DLMD_World_P_LevelTravelStationObject_UAID_2CF05D562853E93502_1134731494:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF44002_2088625027:2:DLMD_Fortress_Grasslands_P_LevelTravelStationObject_UAID_04D9F52032D5F18001_1882045875:2:DLMD_Fortress_Grasslands_P_FastTravelStationObject_UAID_2CF05D10036413E601_1711602384:2:DLMD_Fortress_Grasslands_P_OakVendingMachine_UAID_08BFB89AE7C8AD6702_1395318711:2:DLMD_Fortress_Grasslands_P_OakVendingMachine_UAID_08BFB89AE7C8AD6702_1532504712:2:DLMD_Fortress_Grasslands_P_OakInteractiveObject_UAID_08BFB89AE7C8954C02_2054303087:2:DLMD_Fortress_Grasslands_P_IO_VaultSymbol_UAID_2CF05D1003644A2B02_1889892932:2:DLMD_Fortress_Grasslands_P_OakInteractiveObject_UAID_08BFB89AE7C8954C02_2054300086:2:DLMD_Fortress_Grasslands_P_OakInteractiveObject_UAID_08BFB89AE7C8954C02_2054285085:2:DLMD_Fortress_Grasslands_P_IO_VaultSymbol_UAID_2CF05D1003644B2B02_1747454109:2:DLMD_Fortress_Grasslands_P_FastTravelStationObject_UAID_047BCBA5A4B6F74602_1736717888:2:DLMD_Fortress_Grasslands_P_IO_BossReplay_UAID_E04F43E6AE842F4702_2127496748:2:DLMD_Fortress_Grasslands_P_OakVendingMachine_UAID_08BFB89AE7C8682202_1734027704:2:DLMD_Fortress_Grasslands_P_OakVendingMachine_UAID_08BFB89AE7C8682202_1986935706:2:DLMD_Fortress_Grasslands_P_FastTravelStationObject_UAID_047BCBA5A5DE4FD201_1277874844:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFCBE1802_1726729284:2:DLMD_World_P_IO_BossReplay_UAID_38D54710AFC03E0002_1714446409:2:DLMD_World_P_IO_EchoLog_VH_UAID_04922658D4A71C4902_1919126578:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFC7C0002_1893237322:2:DLMD_World_P_IO_VendingMachine_Health_UAID_2CF05D8C2CE9563A02_1105980886:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_2CF05D8C2CE9563A02_1108628888:2:DLMD_World_P_OakInteractiveObject_UAID_907841CAD8657D0102_1585489597:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001D30202_1708187748:2:DLMD_World_P_IO_EchoLog_VH_UAID_D843AE5FAC6AC44F02_1300922427:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001D20202_1961069570:2:DLMD_World_P_IO_Vault_Key_UAID_025041000001CD0202_2119355694:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F74C52E02_1877204865:2:DLMD_Vault_Mountains_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EAFC1E02_2004169528:2:DLMD_Vault_Mountains_P_FastTravelStationObject_UAID_2CF05D10036449D201_2017186767:2:DLMD_Vault_Mountains_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EAFF1E02_1999986058:2:DLMD_Vault_Mountains_P_IO_VendingMachine_Health_UAID_047BCBA5AA7FD80502_1394120796:2:DLMD_Vault_Mountains_P_IO_VendingMachine_Munitions_UAID_047BCBA5AA7FD80502_1402783798:2:DLMD_Vault_Mountains_P_FastTravelStationObject_UAID_047BCBA534EAEE4602_1796459304:2:DLMD_Vault_Mountains_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6084A02_2068635078:2:DLMD_Vault_Mountains_P_IO_VendingMachine_Health_UAID_047BCBA5AA7F290B02_1889796331:2:DLMD_Vault_Mountains_P_IO_BossReplay_UAID_2CF05D562853D84D02_1287652858:2:DLMD_World_P_IO_VaultSymbol_UAID_2CF05D1003644D3502_1576228160:2:DLMD_Vault_Grasslands_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EA361B02_1806109512:2:DLMD_Vault_Grasslands_P_FastTravelStation_UAID_047BCBA534EAB90D02_1539120784:2:DLMD_Vault_Grasslands_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EA3B1B02_2081091392:2:DLMD_Vault_Grasslands_P_OakVendingMachine_UAID_047BCBA5A4CDAF0302_1824930529:2:DLMD_Vault_Grasslands_P_OakVendingMachine_UAID_047BCBA5A4CDAF0302_1769934528:2:DLMD_Vault_Grasslands_P_FastTravelStationObject_UAID_047BCBA5A4B6A54602_1723672456:2:DLMD_Vault_Grasslands_P_OakVendingMachine_UAID_047BCBA5A4CDAF0302_1242631464:2:DLMD_Vault_Grasslands_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6084A02_1840932076:2:DLMD_Vault_Grasslands_P_IO_BossReplay_UAID_E04F43E6AE84FD4F02_2091336463:2:DLMD_Vault_ShatteredLands_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EACC1C02_1110894968:2:DLMD_Vault_ShatteredLands_P_FastTravelStation_UAID_047BCBA534EA9D2A02_1907018480:2:DLMD_Vault_ShatteredLands_P_IO_Vault_Door_LevelTravel_UAID_047BCBA534EACB1C02_1156853810:2:DLMD_Vault_ShatteredLands_P_OakVendingMachine_UAID_047BCBA5A4CD6B0D02_1173001221:2:DLMD_Vault_ShatteredLands_P_OakVendingMachine_UAID_047BCBA5A4CD6A0D02_2054420044:2:DLMD_Vault_ShatteredLands_P_FastTravelStationObject_UAID_047BCBA534EAE74602_1893266071:2:DLMD_Vault_ShatteredLands_P_OakVendingMachine_UAID_047BCBA5A4CD8A1102_2130303178:2:DLMD_Vault_ShatteredLands_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6094A02_1129515256:2:DLMD_Vault_ShatteredLands_P_IO_BossReplay_UAID_2CF05D562853AF4F02_1787837744:2:DLMD_World_P_FastTravelStation_UAID_14F6D8463D76E94002_1257203087:2:DLMD_World_P_IO_VendingMachine_Health_UAID_CC96E5191F7401F301_1090629968:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_CC96E5191F74AAF301_1856477703:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F74C32E02_1677686507:2:DLMD_Fortress_Mountains_P_LevelTravelStationObject_UAID_B04F1307B522318101_1552810512:2:DLMD_Fortress_Mountains_P_FastTravelStationObject_UAID_0250410000015B9501_1846435520:2:DLMD_Fortress_Mountains_P_IO_VendingMachine_Health_UAID_047BCBA5A4CD4BF401_1093647024:2:DLMD_Fortress_Mountains_P_IO_VendingMachine_Health_UAID_047BCBA5A4CD4BF401_1204749026:2:DLMD_Fortress_Mountains_P_OakInteractiveObject_UAID_047BCBA5A4CDD5F001_1595751437:2:DLMD_Fortress_Mountains_P_OakInteractiveObject_UAID_047BCBA5A4CDD4F001_1184305260:2:DLMD_Fortress_Mountains_P_FastTravelStationObject_UAID_047BCBA5A4B6F84602_1233730065:2:DLMD_Fortress_Mountains_P_IO_BossReplay_UAID_2CF05D5628535B4F02_1586449935:2:DLMD_Fortress_Mountains_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6524B02_1531499128:2:DLMD_Fortress_Mountains_P_IO_VendingMachine_Health_UAID_047BCBA5A4CD38F401_1706584679:2:DLMD_World_P_IO_EchoLog_General_UAID_CC96E5191F74C42E02_1291688686:2:DLMD_World_P_IO_EchoLog_General_UAID_04922658D4A7123F02_2112961214:2:DLMD_World_P_FastTravelStationObject_UAID_907841CAD8650E4A02_1592825107:2:DLMD_World_P_IO_EchoLog_General_UAID_04922658D4A7123F02_2021452213:2:DLMD_World_P_IO_Switch_Evocarium_UAID_907841CAD865A90E02_1344162127:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6AF64002_1122629383:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1118680719:2:DLMD_World_P_IO_ElectiSafe_UAID_D843AE5FAC6A081E02_1171519586:2:DLMD_World_P_OakInteractiveObject_UAID_B04F1314D41B846802_1594983551:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1310495723:2:DLMD_World_P_IO_Switch_Evocarium_UAID_D843AE5FAC6A551F02_1280900193:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFCA81A02_1388992592:2:DLMD_World_P_IO_BossReplay_UAID_38D54710AFC08A0002_1589927784:2:DLMD_World_P_OakInteractiveObject_UAID_00D861C3A6AA7B2402_1523338173:2:DLMD_Fortress_Shatteredlands_P_LevelTravelStationObject_UAID_025041000001609501_1620023403:2:DLMD_Fortress_Shatteredlands_P_FastTravelStationObject_UAID_025041000001609501_1315293402:2:DLMD_Fortress_Shatteredlands_P_OakVendingMachine_UAID_CC96E51C04EA764902_1705089365:2:DLMD_Fortress_Shatteredlands_P_OakVendingMachine_UAID_CC96E51C04EA764902_1705117366:2:DLMD_Fortress_Shatteredlands_P_IO_VaultSymbol_UAID_F8B54DF0012146FE01_1914621704:2:DLMD_Fortress_Shatteredlands_P_IO_VaultSymbol_UAID_F8B54DF00121EFF901_1272575184:2:DLMD_Fortress_Shatteredlands_P_FastTravelStationObject_UAID_047BCBA5A4B6F54602_1712971535:2:DLMD_Fortress_Shatteredlands_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6074A02_2141721898:2:DLMD_Fortress_Shatteredlands_P_OakVendingMachine_UAID_047BCBA5A5DE021F02_1797188587:2:DLMD_Fortress_Shatteredlands_P_IO_BossReplay_UAID_2CF05D5628534C5002_2142538407:2:DLMD_World_P_OakInteractiveObject_UAID_D843AE5FAC6A7B0102_1648938215:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFCD60002_1156551161:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1429190729:2:DLMD_World_P_IO_VendingMachine_Health_UAID_B04F130570D7236B02_1124922654:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_089204DCF776543502_1473933359:2:DLMD_World_P_IO_VaultSymbol_UAID_D843AE5FAC6A6E5902_1890210879:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_089204DCF7761A0E02_1755071993:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_089204DCF7761A0E02_1755041992:2:DLMD_World_P_FastTravelStationObject_UAID_64D69A64CE76077A01_1929442228:2:DLMD_World_P_LevelTravelStationObject_UAID_025041000001617C02_1144379513:2:DLMD_World_P_LevelTravelStationObject_UAID_2CF05D100364712D02_1502694903:2:DLMD_UpperCity_P_FastTravelStationObject_UAID_047BCBA534EAC07002_2081382559:2:DLMD_UpperCity_P_IO_Vault_Door_LevelTravel_Order_UAID_E04F43E6DB33484B02_1773167372:2:DLMD_UpperCity_P_IO_Vault_Door_LevelTravel_Order_UAID_E04F43E6DB33494B02_1474192549:2:DLMD_UpperCity_P_LevelTravelStationObject_UAID_64D69A64CE768B8C01_2092729463:2:DLMD_UpperCity_P_IO_VendingMachine_Health_UAID_74563CB78D1FA15C02_1248111989:2:DLMD_UpperCity_P_FastTravelStationObject_UAID_E04F43E63017674902_2010716712:2:DLMD_UpperCity_P_IO_VendingMachine_ResupplyStation_UAID_74563CB78D1FA15C02_1248103988:2:DLMD_UpperCity_P_IO_BossReplay_UAID_74563CB78D1FA15C02_1362280990:2:DLMD_UpperCity_P_IO_EchoLog_General_UAID_D843AE100841313802_1150568256:2:DLMD_UpperCity_P_IO_VaultSymbol_UAID_E04F43E63017521F02_2066367666:2:DLMD_UpperCity_P_IO_VaultSymbol_UAID_E04F43E63017521F02_1669482664:2:DLMD_UpperCity_P_IO_EchoLog_General_UAID_D843AE100841333802_1767995609:2:DLMD_UpperCity_P_IO_VendingMachine_Health_UAID_047BCBA5A5DE55F801_1313608013:2:DLMD_UpperCity_P_IO_VendingMachine_ResupplyStation_UAID_047BCBA5A4B6094A02_1442164258:2:DLMD_UpperCity_P_IO_BossReplay_UAID_E04F43E6AE84A05002_1128500350:2:DLMD_UpperCity_P_FastTravelStationObject_UAID_047BCBA5A4B6F84602_1946814066:2:DLMD_World_P_IO_EchoLog_Arjay_UAID_5811224CB628B03902_1600656744:2:DLMD_World_P_IO_TranshumanistShrine_UAID_5811224CB6289C0F02_1088885797:2:DLMD_World_P_FastTravelStationObject_UAID_64D69A64CE76087A01_1645300414:2:DLMD_World_P_IO_FirmwareTransferMachine_UAID_CC96E5191F74A56C02_1684868610:2:DLMD_World_P_IO_TargetPracticeDummy_Static_UAID_0250410000018B4902_1157117057:2:DLMD_World_P_IO_TargetPracticeDummy_Static_UAID_5811224CB6282B4902_1824736333:2:DLMD_World_P_IO_EchoLog_General_UAID_5811224CB6286C3902_1218650699:2:DLMD_World_P_IO_PlayerBank_UAID_CC96E5191F746C6502_1495188169:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_CC96E5191F746C6502_1415785167:2:DLMD_World_P_IO_RespecMachine_UAID_CC96E5191F746C6502_1381588163:2:DLMD_World_P_IO_TargetPracticeDummy_Static_UAID_025041000001C54902_1613658747:2:DLMD_World_P_IO_TargetPracticeDummy_Static_UAID_025041000001C54902_1694529751:2:DLMD_World_P_IO_TargetPracticeDummy_Static_UAID_CC96E5191F74366802_1965053823:2:DLMD_World_P_IO_VendingMachine_Legend_A_UAID_B04F1314BE4DB02402_1237989537:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1180777721:2:DLMD_World_P_IO_LostCapsule_CarryableDispenser_UAID_D843AE5FAC6A091E02_1690415769:2:DLMD_World_P_IO_EchoLog_VH_UAID_D843AE5FAC6AC44F02_1278599425:2:DLMD_World_P_IO_VendingMachine_Legend_A_UAID_B04F1314BE4D902502_1903607935:2:DLMD_World_P_OakInteractiveObject_UAID_AC12039C9711FA4B02_1458825733:2:DLMD_World_P_IO_VendingMachine_Munitions_UAID_089204DCF69B9B0002_1095338784:2:DLMD_World_P_FastTravelStationObject_UAID_E04F43E6DB3946D201_1271129239:2:DLMD_World_P_IO_EchoLog_Arjay_UAID_244BFE96422DD73102_1954339194:2:DLMD_World_P_IO_VaultSymbol_UAID_244BFE96422D9EED01_1845723300:2:DLMD_World_P_IO_BossReplay_UAID_244BFE96422D3AFF01_2066486654:2:DLMD_World_P_IO_VendingMachine_Health_UAID_907841CAD8650E4A02_1545886106:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_907841CAD8650F4A02_1815599288:2:DLMD_World_P_IO_VendingMachine_ResupplyStation_UAID_94F6D6F414DE0E3A02_1602261212:2:DLMD_World_P_IO_VendingMachine_Health_UAID_94F6D6F414DE0E3A02_1612325214:2:DLMD_World_P_IO_BossReplay_UAID_54BF6467AEFC1B0102_1273536307:2:DLMD_World_P_IO_VaultSymbol_UAID_5811224CB628A90F02_1434314105:2:DLMD_World_P_IO_EchoLog_General_MissionDriven_UAID_025041000001F56102_1603629048:2:'
+oak.ui.progression_data: 
+  ui_progression_data: 
+    active_tree_index: 1
+    dont_ask_again_skills: false
+    dont_ask_again_respec_skills: false
+    dont_ask_again_specializations: false
+    dont_ask_again_respec_specializations: false
+    dont_ask_again_respec_node: false
+save_game_header: 
+  guid: 08B0EE304C83934DD54DAEBCB03F7EA6
+  timestamp: 1758908507
+world_state: 
+  world_p.top.base.io_worldtrigger_propagandasystem_force_02: 
+    team: INVALID_TEAM
+  world_p.top.base.io_damageable_burritogra4: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+  world_p.top.base.io_damageable_burritogra2: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+  world_p.top.base.io_damageable_burritogra3: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+  world_p.top.base.io_worldtrigger_propagandasystem_force_04: 
+    team: INVALID_TEAM
+  world_p.top.base.io_worldtrigger_propagandasystem_force_03: 
+    team: INVALID_TEAM
+  world_p.top.base.io_worldtrigger_propagandasystem_force_05: 
+    team: INVALID_TEAM
+    consumed: TRUE
+  world_p.top.base.io_damageable_burritogra5: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+  world_p.top.base.io_damageable_burritosha1: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+  world_p.top.base.io_damageable_burritosha5: 
+    damageable_state: Damageable
+    team: Team_IO_Combat
+activities: 
+  allactivities: 
+timed_facts: 
